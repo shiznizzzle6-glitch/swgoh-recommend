@@ -103,11 +103,16 @@ def _parse_mod(raw: dict[str, Any]) -> Mod | None:
     )
 
 
+# Squad Arena's pvpProfile tab. It was tab 1 until a late-2026 game update moved
+# it to tab 4 (Fleet stayed on 2); both are accepted so older payloads still parse.
+SQUAD_ARENA_TABS = frozenset({1, 4})
+
+
 def _parse_pvp(data: dict[str, Any], id_to_base: dict[str, str]) -> tuple[int | None, int | None, list[str]]:
     """Pull Squad + Fleet arena ranks and the set Squad-Arena defense team.
 
-    `pvpProfile` is a small list of tabs: tab 1 == Squad Arena, tab 2 == Fleet
-    Arena. Each carries the player's current `rank` and the `squad` they've set
+    `pvpProfile` is a small list of tabs: Squad Arena (see SQUAD_ARENA_TABS) and
+    tab 2 == Fleet Arena. Each carries the player's current `rank` and the `squad` they've set
     on defense, whose cells reference roster units by instance id (not base id),
     so we translate through `id_to_base`.
     """
@@ -120,7 +125,7 @@ def _parse_pvp(data: dict[str, Any], id_to_base: dict[str, str]) -> tuple[int | 
         tab_id = int(tab.get("tab") or 0)
         rank = tab.get("rank")
         rank = int(rank) if rank is not None else None
-        if tab_id == 1:
+        if tab_id in SQUAD_ARENA_TABS:
             squad_rank = rank
             cells = ((tab.get("squad") or {}).get("cell")) or []
             ordered = sorted(cells, key=lambda c: int(c.get("cellIndex") or 0))

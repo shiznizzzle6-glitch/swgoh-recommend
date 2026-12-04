@@ -104,6 +104,31 @@ def test_parse_pvp_ranks_and_defense_squad():
     assert defense == ["CALKESTIS", "FIFTHBROTHER", "MACEWINDU"]
 
 
+def test_parse_pvp_squad_arena_on_tab_4():
+    """A late-2026 game update moved Squad Arena to tab 4; the shape is real
+    (fleet on 2 with 8 cells, squad on 4 with 5), only the ids are trimmed."""
+    data = {
+        "pvpProfile": [
+            {"tab": 2, "rank": 67, "eventId": "", "squad": {"cell": []}},
+            {
+                "tab": 4,
+                "rank": 334,
+                "eventId": "",
+                "squad": {
+                    "cell": [
+                        {"cellIndex": 1, "unitId": "idB"},
+                        {"cellIndex": 0, "unitId": "idA"},
+                    ]
+                },
+            },
+        ]
+    }
+    squad_rank, fleet_rank, defense = _parse_pvp(data, {"idA": "MACEWINDU", "idB": "CALKESTIS"})
+    assert squad_rank == 334
+    assert fleet_rank == 67
+    assert defense == ["MACEWINDU", "CALKESTIS"]
+
+
 def test_parse_pvp_missing_profile_is_safe():
     squad_rank, fleet_rank, defense = _parse_pvp({}, {})
     assert squad_rank is None
