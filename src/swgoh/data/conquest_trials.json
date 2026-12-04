@@ -568,5 +568,25 @@
    }
   ],
   "effects": []
+ },
+ {
+  "number": 21,
+  "reward_unit": "The Stranger",
+  "opponent": "Stranger",
+  "tips": [
+   "Earn The Stranger shards by fighting against The Stranger in this epic battle on Khofar."
+  ],
+  "requirements": [
+   "Relic 3+ Characters"
+  ],
+  "min_relic": 3,
+  "modifiers": [
+   {
+    "scope": "Enemy",
+    "name": "Unrestrained",
+    "text": "Whenever an ally uses an ability on their turn, Starkiller assists (limit once per turn) dealing 10% more damage."
+   }
+  ],
+  "effects": []
  }
 ]
