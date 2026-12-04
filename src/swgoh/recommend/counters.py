@@ -201,6 +201,9 @@ TOOLS: tuple[Tool, ...] = (
         # "instantly defeated" is usually passive — something happening *to* a
         # unit — so only the active form counts as a tool you can bring.
         (r"instantly defeat(?!ed\b)",),
+        # A unit defeating *itself* ("Imperial Probe Droid instantly defeats
+        # itself") is a self-destruct, not a way to remove an enemy.
+        excludes=(r"instantly defeats? (?:itself|himself|herself|themselves|themself)\b",),
     ),
     Tool(
         "cooldown_increase",

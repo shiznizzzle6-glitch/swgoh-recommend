@@ -90,8 +90,24 @@ def test_instant_defeat_tool_ignores_passive_wording():
     passive = ["otherwise, they are instantly defeated"]
     active = ["This ability instantly defeats target enemy"]
     tool = next(t for t in TOOLS if t.key == "instant_defeat")
-    assert _find(tool.patterns, passive) is None
-    assert _find(tool.patterns, active) is not None
+    assert _find(tool.patterns, passive, tool.excludes) is None
+    assert _find(tool.patterns, active, tool.excludes) is not None
+
+
+def test_instant_defeat_tool_ignores_self_destruct():
+    """Imperial Probe Droid's "instantly defeats itself" is a self-destruct —
+    it can't remove an enemy, so it isn't an instant-defeat tool."""
+    from swgoh.recommend.counters import _find, _sentences
+
+    tool = next(t for t in TOOLS if t.key == "instant_defeat")
+    probe = "Deal Physical damage to all enemies. Imperial Probe Droid instantly defeats itself."
+    assert _find(tool.patterns, _sentences(probe), tool.excludes) is None
+
+    player = Player(
+        name="T", ally_code="1",
+        units=[Unit(base_id="IMPERIALPROBEDROID", name="Probe", stars=5, gear_level=8)],
+    )
+    assert find_tool_bearers(player, tool) == []
 
 
 def test_revive_threat_recommends_revive_prevention():
