@@ -1,53 +1,109 @@
 {
  "_meta": {
   "source": "swgoh.gg roster export",
-  "units": 155
+  "units": 277
  },
  "stats": {
+  "4LOM": {
+   "Health": 479.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "AAYLASECURA": {
+   "Health": 676.0,
+   "Speed": 80.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
+  "ADELPHIRANGER": {
+   "Health": 55514.0,
+   "Speed": 145.0,
+   "Armor": 55.99,
+   "Critical Chance": 34.08,
+   "Potency": 26.0,
+   "Tenacity": 116.0,
+   "Protection": 63219.0
+  },
   "ADMINISTRATORLANDO": {
-   "Health": 10057.0,
-   "Speed": 104.0,
-   "Armor": 17.81,
-   "Critical Chance": 25.5,
-   "Potency": 8.0,
-   "Tenacity": 24.0,
-   "Protection": 6980.0
+   "Health": 44367.0,
+   "Speed": 135.0,
+   "Armor": 43.81,
+   "Critical Chance": 71.67,
+   "Potency": 44.0,
+   "Tenacity": 41.0,
+   "Protection": 34900.0
   },
   "ADMIRALACKBAR": {
-   "Health": 19636.0,
-   "Speed": 119.0,
-   "Armor": 26.68,
-   "Critical Chance": 22.42,
-   "Potency": 26.0,
-   "Tenacity": 30.0,
-   "Protection": 31752.0
+   "Health": 41818.0,
+   "Speed": 139.0,
+   "Armor": 45.44,
+   "Critical Chance": 30.25,
+   "Potency": 36.0,
+   "Tenacity": 60.0,
+   "Protection": 39690.0
+  },
+  "ADMIRALPIETT": {
+   "Health": 30073.0,
+   "Speed": 179.0,
+   "Armor": 31.85,
+   "Critical Chance": 46.92,
+   "Potency": 43.0,
+   "Tenacity": 83.0,
+   "Protection": 54622.0
+  },
+  "ADMIRALRADDUS": {
+   "Health": 58715.0,
+   "Speed": 194.0,
+   "Armor": 53.45,
+   "Critical Chance": 39.58,
+   "Potency": 13.0,
+   "Tenacity": 123.0,
+   "Protection": 57732.0
   },
   "AHSOKATANO": {
-   "Health": 10048.0,
-   "Speed": 93.0,
-   "Armor": 20.66,
-   "Critical Chance": 39.67,
-   "Potency": 0.0,
-   "Tenacity": 16.0,
-   "Protection": 6980.0
+   "Health": 45048.0,
+   "Speed": 125.0,
+   "Armor": 44.92,
+   "Critical Chance": 90.17,
+   "Potency": 23.0,
+   "Tenacity": 33.0,
+   "Protection": 34900.0
+  },
+  "AMILYNHOLDO": {
+   "Health": 61085.0,
+   "Speed": 110.0,
+   "Armor": 52.97,
+   "Critical Chance": 41.33,
+   "Potency": 7.0,
+   "Tenacity": 56.0,
+   "Protection": 60390.0
   },
   "ANAKINKNIGHT": {
-   "Health": 15375.0,
-   "Speed": 137.0,
-   "Armor": 21.34,
-   "Critical Chance": 26.0,
-   "Potency": 7.0,
-   "Tenacity": 25.0,
-   "Protection": 7051.0
+   "Health": 56473.0,
+   "Speed": 164.0,
+   "Armor": 47.47,
+   "Critical Chance": 70.08,
+   "Potency": 56.0,
+   "Tenacity": 41.0,
+   "Protection": 38207.0
   },
   "APPO": {
-   "Health": 6635.0,
-   "Speed": 105.0,
-   "Armor": 10.93,
-   "Critical Chance": 14.5,
+   "Health": 8543.0,
+   "Speed": 131.0,
+   "Armor": 14.26,
+   "Critical Chance": 16.29,
    "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Tenacity": 22.0
+  },
+  "ARCTROOPER501ST": {
+   "Health": 5159.0,
+   "Speed": 105.0,
+   "Armor": 7.41,
+   "Critical Chance": 13.04,
+   "Tenacity": 15.0
   },
   "ARMORER": {
    "Health": 23025.0,
@@ -59,31 +115,58 @@
    "Protection": 48363.0
   },
   "ASAJVENTRESS": {
-   "Health": 43175.0,
+   "Health": 54803.0,
    "Speed": 124.0,
-   "Armor": 37.59,
-   "Critical Chance": 53.17,
+   "Armor": 45.02,
+   "Critical Chance": 73.5,
    "Potency": 43.0,
    "Tenacity": 42.0,
    "Protection": 36710.0
   },
+  "AURRA_SING": {
+   "Health": 45580.0,
+   "Speed": 167.0,
+   "Armor": 39.6,
+   "Critical Chance": 67.21,
+   "Potency": 33.0,
+   "Tenacity": 38.0,
+   "Protection": 44131.0
+  },
+  "B1BATTLEDROIDV2": {
+   "Health": 38585.0,
+   "Speed": 165.0,
+   "Armor": 40.94,
+   "Critical Chance": 77.71,
+   "Potency": 72.0,
+   "Tenacity": 29.0,
+   "Protection": 35759.0
+  },
+  "B1MERCDROID": {
+   "Health": 31095.0,
+   "Speed": 153.0,
+   "Armor": 44.01,
+   "Critical Chance": 46.0,
+   "Potency": 102.0,
+   "Tenacity": 40.0,
+   "Protection": 63319.0
+  },
   "B2SUPERBATTLEDROID": {
-   "Health": 600.0,
-   "Speed": 100.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.25,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 56289.0,
+   "Speed": 131.0,
+   "Armor": 57.49,
+   "Critical Chance": 49.5,
+   "Potency": 58.0,
+   "Tenacity": 68.0,
+   "Protection": 57097.0
   },
   "BADBATCHECHO": {
-   "Health": 16881.0,
-   "Speed": 178.0,
-   "Armor": 30.52,
-   "Critical Chance": 18.5,
+   "Health": 50429.0,
+   "Speed": 198.0,
+   "Armor": 50.87,
+   "Critical Chance": 33.96,
    "Potency": 43.0,
-   "Tenacity": 47.0,
-   "Protection": 34652.0
+   "Tenacity": 87.0,
+   "Protection": 42670.0
   },
   "BADBATCHHUNTER": {
    "Health": 60275.0,
@@ -95,22 +178,22 @@
    "Protection": 49527.0
   },
   "BADBATCHOMEGA": {
-   "Health": 10805.0,
+   "Health": 13865.0,
    "Speed": 109.0,
-   "Armor": 20.76,
-   "Critical Chance": 26.67,
+   "Armor": 24.42,
+   "Critical Chance": 30.5,
    "Potency": 6.0,
    "Tenacity": 20.0,
    "Protection": 11547.0
   },
   "BADBATCHTECH": {
-   "Health": 2171.0,
-   "Speed": 95.0,
-   "Armor": 6.01,
-   "Critical Chance": 11.79,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 35517.0,
+   "Speed": 160.0,
+   "Armor": 42.75,
+   "Critical Chance": 26.46,
+   "Potency": 93.0,
+   "Tenacity": 81.0,
+   "Protection": 57732.0
   },
   "BADBATCHWRECKER": {
    "Health": 62876.0,
@@ -121,6 +204,15 @@
    "Tenacity": 68.0,
    "Protection": 56915.0
   },
+  "BARRISSOFFEE": {
+   "Health": 26463.0,
+   "Speed": 116.0,
+   "Armor": 31.41,
+   "Critical Chance": 29.04,
+   "Potency": 20.0,
+   "Tenacity": 29.0,
+   "Protection": 37246.0
+  },
   "BASTILASHAN": {
    "Health": 14099.0,
    "Speed": 114.0,
@@ -130,293 +222,462 @@
    "Tenacity": 22.0,
    "Protection": 10928.0
   },
+  "BASTILASHANDARK": {
+   "Health": 725.0,
+   "Speed": 100.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
+  "BATCHERS3": {
+   "Health": 635.0,
+   "Speed": 108.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
   "BAZEMALBUS": {
-   "Health": 16315.0,
-   "Speed": 90.0,
-   "Armor": 25.74,
-   "Critical Chance": 22.79,
-   "Potency": 28.0,
-   "Tenacity": 25.0,
-   "Protection": 9788.0
+   "Health": 52883.0,
+   "Speed": 110.0,
+   "Armor": 55.81,
+   "Critical Chance": 47.58,
+   "Potency": 48.0,
+   "Tenacity": 50.0,
+   "Protection": 56640.0
   },
   "BB8": {
-   "Health": 8508.0,
+   "Health": 11604.0,
    "Speed": 144.0,
-   "Armor": 15.73,
-   "Critical Chance": 17.71,
+   "Armor": 17.37,
+   "Critical Chance": 20.58,
    "Potency": 15.0,
    "Tenacity": 20.0,
    "Protection": 7607.0
   },
   "BIGGSDARKLIGHTER": {
-   "Health": 12758.0,
-   "Speed": 108.0,
-   "Armor": 19.96,
-   "Critical Chance": 32.67,
-   "Potency": 33.0,
-   "Tenacity": 25.0,
-   "Protection": 14309.0
+   "Health": 38074.0,
+   "Speed": 128.0,
+   "Armor": 43.31,
+   "Critical Chance": 63.83,
+   "Potency": 51.0,
+   "Tenacity": 36.0,
+   "Protection": 48293.0
   },
   "BISHOP": {
-   "Health": 25691.0,
+   "Health": 27077.0,
    "Speed": 142.0,
-   "Armor": 30.37,
-   "Critical Chance": 28.79,
+   "Armor": 31.49,
+   "Critical Chance": 29.79,
    "Potency": 49.0,
    "Tenacity": 61.0,
    "Protection": 59675.0
   },
   "BISTAN": {
-   "Health": 497.0,
-   "Speed": 100.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.38,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 11483.0,
+   "Speed": 129.0,
+   "Armor": 18.94,
+   "Critical Chance": 26.08,
+   "Potency": 25.0,
+   "Tenacity": 22.0,
+   "Protection": 3329.0
   },
   "BOBAFETT": {
-   "Health": 12389.0,
-   "Speed": 135.0,
-   "Armor": 22.21,
-   "Critical Chance": 33.58,
-   "Potency": 20.0,
-   "Tenacity": 29.0,
-   "Protection": 11125.0
+   "Health": 41113.0,
+   "Speed": 167.0,
+   "Armor": 41.16,
+   "Critical Chance": 72.83,
+   "Potency": 49.0,
+   "Tenacity": 45.0,
+   "Protection": 34768.0
+  },
+  "BODHIROOK": {
+   "Health": 10175.0,
+   "Speed": 126.0,
+   "Armor": 17.69,
+   "Critical Chance": 21.62,
+   "Potency": 9.0,
+   "Tenacity": 21.0,
+   "Protection": 3188.0
   },
   "BOKATAN": {
-   "Health": 13891.0,
-   "Speed": 132.0,
-   "Armor": 24.06,
-   "Critical Chance": 30.0,
-   "Potency": 38.0,
-   "Tenacity": 47.0,
-   "Protection": 27920.0
+   "Health": 31395.0,
+   "Speed": 152.0,
+   "Armor": 29.44,
+   "Critical Chance": 45.63,
+   "Potency": 68.0,
+   "Tenacity": 77.0,
+   "Protection": 34900.0
+  },
+  "BOOMADIER": {
+   "Health": 641.0,
+   "Speed": 105.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
   },
   "BOSSK": {
-   "Health": 22114.0,
-   "Speed": 151.0,
-   "Armor": 25.39,
-   "Critical Chance": 25.79,
-   "Potency": 28.0,
-   "Tenacity": 28.0,
-   "Protection": 30429.0
+   "Health": 52852.0,
+   "Speed": 171.0,
+   "Armor": 50.64,
+   "Critical Chance": 56.92,
+   "Potency": 50.0,
+   "Tenacity": 55.0,
+   "Protection": 56215.0
+  },
+  "BOSSNASS": {
+   "Health": 497.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "BOUSHH": {
+   "Health": 54339.0,
+   "Speed": 185.0,
+   "Armor": 38.14,
+   "Critical Chance": 44.67,
+   "Potency": 141.0,
+   "Tenacity": 77.0,
+   "Protection": 57707.0
+  },
+  "BRUTUS": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "C3POCHEWBACCA": {
+   "Health": 66315.0,
+   "Speed": 168.0,
+   "Armor": 48.9,
+   "Critical Chance": 50.88,
+   "Potency": 36.0,
+   "Tenacity": 54.0,
+   "Protection": 43709.0
+  },
+  "C3POLEGENDARY": {
+   "Health": 64527.0,
+   "Speed": 152.0,
+   "Armor": 58.05,
+   "Critical Chance": 38.33,
+   "Potency": 65.0,
+   "Tenacity": 43.0,
+   "Protection": 55625.0
   },
   "CADBANE": {
-   "Health": 10383.0,
-   "Speed": 107.0,
-   "Armor": 18.84,
-   "Critical Chance": 31.42,
-   "Potency": 8.0,
-   "Tenacity": 21.0,
-   "Protection": 9317.0
+   "Health": 46703.0,
+   "Speed": 133.0,
+   "Armor": 43.61,
+   "Critical Chance": 77.04,
+   "Potency": 36.0,
+   "Tenacity": 35.0,
+   "Protection": 46584.0
   },
   "CALKESTIS": {
-   "Health": 47494.0,
+   "Health": 48556.0,
    "Speed": 153.0,
-   "Armor": 53.04,
-   "Critical Chance": 59.58,
+   "Armor": 53.52,
+   "Critical Chance": 61.0,
    "Potency": 27.0,
    "Tenacity": 74.0,
    "Protection": 57732.0
   },
+  "CANDEROUSORDO": {
+   "Health": 636.0,
+   "Speed": 108.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "CAPTAINDROGAN": {
+   "Health": 58965.0,
+   "Speed": 182.0,
+   "Armor": 41.27,
+   "Critical Chance": 57.04,
+   "Potency": 146.0,
+   "Tenacity": 107.0,
+   "Protection": 50738.0
+  },
+  "CAPTAINENOCH": {
+   "Health": 15720.0,
+   "Speed": 150.0,
+   "Armor": 18.43,
+   "Critical Chance": 26.04,
+   "Potency": 16.0,
+   "Tenacity": 34.0,
+   "Protection": 37331.0
+  },
   "CAPTAINREX": {
-   "Health": 12157.0,
-   "Speed": 135.0,
-   "Armor": 18.48,
-   "Critical Chance": 24.58,
-   "Potency": 3.0,
-   "Tenacity": 28.0,
-   "Protection": 12444.0
+   "Health": 61311.0,
+   "Speed": 173.0,
+   "Armor": 47.6,
+   "Critical Chance": 50.08,
+   "Potency": 46.0,
+   "Tenacity": 88.0,
+   "Protection": 62219.0
+  },
+  "CAPTAINSILVO": {
+   "Health": 425.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.42,
+   "Tenacity": 15.0
   },
   "CAPTAINTARPALS": {
-   "Health": 3539.0,
+   "Health": 5717.0,
    "Speed": 109.0,
-   "Armor": 6.53,
-   "Critical Chance": 14.25,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 10.15,
+   "Critical Chance": 16.83,
+   "Tenacity": 15.0
   },
   "CARADUNE": {
-   "Health": 29070.0,
-   "Speed": 157.0,
-   "Armor": 29.91,
-   "Critical Chance": 32.0,
-   "Potency": 31.0,
-   "Tenacity": 46.0,
-   "Protection": 48363.0
+   "Health": 43006.0,
+   "Speed": 177.0,
+   "Armor": 34.78,
+   "Critical Chance": 45.79,
+   "Potency": 53.0,
+   "Tenacity": 62.0,
+   "Protection": 59130.0
   },
   "CARSONTEVA": {
-   "Health": 25598.0,
+   "Health": 27578.0,
    "Speed": 159.0,
-   "Armor": 24.96,
-   "Critical Chance": 26.21,
+   "Armor": 27.18,
+   "Critical Chance": 28.75,
    "Potency": 27.0,
    "Tenacity": 62.0,
    "Protection": 30352.0
   },
+  "CARTHONASI": {
+   "Health": 43570.0,
+   "Speed": 179.0,
+   "Armor": 37.1,
+   "Critical Chance": 71.92,
+   "Potency": 41.0,
+   "Tenacity": 35.0,
+   "Protection": 40831.0
+  },
   "CASSIANANDOR": {
-   "Health": 13932.0,
-   "Speed": 128.0,
-   "Armor": 17.97,
-   "Critical Chance": 24.88,
-   "Potency": 56.0,
-   "Tenacity": 26.0,
-   "Protection": 18150.0
+   "Health": 47104.0,
+   "Speed": 154.0,
+   "Armor": 47.81,
+   "Critical Chance": 44.17,
+   "Potency": 66.0,
+   "Tenacity": 49.0,
+   "Protection": 41250.0
   },
   "CC2224": {
-   "Health": 8250.0,
+   "Health": 10590.0,
    "Speed": 115.0,
-   "Armor": 15.49,
-   "Critical Chance": 23.04,
+   "Armor": 18.22,
+   "Critical Chance": 26.38,
    "Potency": 11.0,
    "Tenacity": 20.0,
    "Protection": 7052.0
   },
   "CEREJUNDA": {
-   "Health": 16633.0,
-   "Speed": 120.0,
-   "Armor": 24.24,
-   "Critical Chance": 27.04,
-   "Potency": 57.0,
-   "Tenacity": 31.0,
-   "Protection": 46186.0
+   "Health": 36373.0,
+   "Speed": 132.0,
+   "Armor": 50.75,
+   "Critical Chance": 48.17,
+   "Potency": 67.0,
+   "Tenacity": 81.0,
+   "Protection": 57732.0
+  },
+  "CHEWBACCALEGENDARY": {
+   "Health": 51864.0,
+   "Speed": 157.0,
+   "Armor": 44.49,
+   "Critical Chance": 67.46,
+   "Potency": 28.0,
+   "Tenacity": 43.0,
+   "Protection": 52140.0
   },
   "CHIEFCHIRPA": {
-   "Health": 16917.0,
-   "Speed": 116.0,
-   "Armor": 23.97,
-   "Critical Chance": 24.83,
+   "Health": 46363.0,
+   "Speed": 136.0,
+   "Armor": 47.34,
+   "Critical Chance": 48.25,
    "Potency": 30.0,
    "Tenacity": 26.0,
-   "Protection": 30040.0
+   "Protection": 37550.0
+  },
+  "CHIEFNEBIT": {
+   "Health": 50694.0,
+   "Speed": 135.0,
+   "Armor": 53.14,
+   "Critical Chance": 44.67,
+   "Potency": 13.0,
+   "Tenacity": 59.0,
+   "Protection": 56825.0
   },
   "CHIRRUTIMWE": {
-   "Health": 9396.0,
-   "Speed": 141.0,
-   "Armor": 16.33,
-   "Critical Chance": 29.29,
+   "Health": 39202.0,
+   "Speed": 173.0,
+   "Armor": 50.52,
+   "Critical Chance": 78.25,
    "Potency": 1.0,
-   "Tenacity": 21.0,
-   "Protection": 6217.0
+   "Tenacity": 45.0,
+   "Protection": 31082.0
   },
   "CHOPPERS3": {
-   "Health": 9764.0,
-   "Speed": 152.0,
-   "Armor": 20.21,
-   "Critical Chance": 23.71,
-   "Potency": 17.0,
-   "Tenacity": 24.0,
-   "Protection": 9395.0
+   "Health": 57468.0,
+   "Speed": 172.0,
+   "Armor": 55.47,
+   "Critical Chance": 46.96,
+   "Potency": 47.0,
+   "Tenacity": 55.0,
+   "Protection": 46975.0
   },
   "CLONESERGEANTPHASEI": {
-   "Health": 9879.0,
-   "Speed": 98.0,
-   "Armor": 19.79,
-   "Critical Chance": 24.58,
-   "Potency": 5.0,
-   "Tenacity": 21.0,
-   "Protection": 8019.0
+   "Health": 52365.0,
+   "Speed": 127.0,
+   "Armor": 45.07,
+   "Critical Chance": 87.67,
+   "Potency": 41.0,
+   "Tenacity": 45.0,
+   "Protection": 40094.0
+  },
+  "CLONEWARSCHEWBACCA": {
+   "Health": 702.0,
+   "Speed": 85.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "COLONELSTARCK": {
+   "Health": 517.0,
+   "Speed": 103.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.42,
+   "Tenacity": 15.0
   },
   "COMMANDERLUKESKYWALKER": {
-   "Health": 11556.0,
-   "Speed": 146.0,
-   "Armor": 19.96,
-   "Critical Chance": 34.25,
-   "Potency": 1.0,
-   "Tenacity": 19.0,
-   "Protection": 7527.0
+   "Health": 48712.0,
+   "Speed": 172.0,
+   "Armor": 47.98,
+   "Critical Chance": 85.67,
+   "Potency": 41.0,
+   "Tenacity": 45.0,
+   "Protection": 37634.0
+  },
+  "CORUSCANTUNDERWORLDPOLICE": {
+   "Health": 478.0,
+   "Speed": 100.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
   },
   "COUNTDOOKU": {
-   "Health": 12213.0,
-   "Speed": 161.0,
-   "Armor": 19.35,
-   "Critical Chance": 28.04,
+   "Health": 17527.0,
+   "Speed": 167.0,
+   "Armor": 23.33,
+   "Critical Chance": 31.58,
    "Potency": 75.0,
-   "Tenacity": 26.0,
-   "Protection": 12665.0
+   "Tenacity": 29.0,
+   "Protection": 23028.0
   },
   "CROSSHAIRS3": {
-   "Health": 3503.0,
+   "Health": 7625.0,
    "Speed": 105.0,
-   "Armor": 6.32,
-   "Critical Chance": 14.17,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 13.21,
+   "Critical Chance": 19.29,
+   "Tenacity": 15.0
   },
   "CT210408": {
-   "Health": 9850.0,
+   "Health": 11866.0,
    "Speed": 127.0,
-   "Armor": 13.92,
-   "Critical Chance": 18.13,
+   "Armor": 16.78,
+   "Critical Chance": 20.0,
    "Potency": 11.0,
    "Tenacity": 23.0,
    "Protection": 8648.0
   },
   "CT5555": {
-   "Health": 15303.0,
-   "Speed": 115.0,
-   "Armor": 29.66,
-   "Critical Chance": 20.38,
-   "Potency": 5.0,
-   "Tenacity": 26.0,
-   "Protection": 9896.0
+   "Health": 57696.0,
+   "Speed": 135.0,
+   "Armor": 64.03,
+   "Critical Chance": 48.54,
+   "Potency": 50.0,
+   "Tenacity": 53.0,
+   "Protection": 60493.0
   },
   "CT7567": {
-   "Health": 8470.0,
+   "Health": 11548.0,
    "Speed": 127.0,
-   "Armor": 15.01,
-   "Critical Chance": 23.04,
+   "Armor": 18.53,
+   "Critical Chance": 29.0,
    "Potency": 10.0,
-   "Tenacity": 22.0,
-   "Protection": 6247.0
+   "Tenacity": 24.0,
+   "Protection": 9995.0
   },
   "DAKA": {
-   "Health": 10679.0,
+   "Health": 13541.0,
    "Speed": 126.0,
-   "Armor": 16.08,
-   "Critical Chance": 18.13,
+   "Armor": 18.74,
+   "Critical Chance": 20.46,
    "Potency": 20.0,
    "Tenacity": 21.0,
    "Protection": 8456.0
   },
   "DARKTROOPER": {
-   "Health": 12921.0,
-   "Speed": 147.0,
-   "Armor": 18.26,
-   "Critical Chance": 19.62,
-   "Potency": 21.0,
-   "Tenacity": 22.0,
-   "Protection": 8765.0
+   "Health": 33515.0,
+   "Speed": 179.0,
+   "Armor": 42.49,
+   "Critical Chance": 36.58,
+   "Potency": 55.0,
+   "Tenacity": 59.0,
+   "Protection": 44822.0
+  },
+  "DARTHJARJAR": {
+   "Health": 39119.0,
+   "Speed": 169.0,
+   "Armor": 40.61,
+   "Critical Chance": 24.71,
+   "Potency": 35.0,
+   "Tenacity": 77.0,
+   "Protection": 57469.0
   },
   "DARTHNIHILUS": {
-   "Health": 14841.0,
+   "Health": 18081.0,
    "Speed": 112.0,
-   "Armor": 15.97,
-   "Critical Chance": 16.54,
+   "Armor": 18.94,
+   "Critical Chance": 18.88,
    "Potency": 28.0,
    "Tenacity": 25.0,
    "Protection": 11222.0
   },
   "DARTHSIDIOUS": {
-   "Health": 8189.0,
+   "Health": 10691.0,
    "Speed": 142.0,
-   "Armor": 20.32,
-   "Critical Chance": 25.38,
-   "Potency": 0.0,
+   "Armor": 22.59,
+   "Critical Chance": 28.71,
    "Tenacity": 23.0,
    "Protection": 7000.0
   },
+  "DARTHTALON": {
+   "Health": 595.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.42,
+   "Tenacity": 15.0
+  },
+  "DASHRENDAR": {
+   "Health": 19459.0,
+   "Speed": 170.0,
+   "Armor": 29.67,
+   "Critical Chance": 36.88,
+   "Potency": 45.0,
+   "Tenacity": 47.0,
+   "Protection": 28681.0
+  },
   "DATHCHA": {
-   "Health": 513.0,
+   "Health": 549.0,
    "Speed": 80.0,
    "Armor": 34.78,
-   "Critical Chance": 10.33,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Critical Chance": 10.38,
+   "Tenacity": 15.0
   },
   "DEATHTROOPER": {
    "Health": 13296.0,
@@ -428,22 +689,31 @@
    "Protection": 8789.0
   },
   "DEATHTROOPERPERIDEA": {
-   "Health": 425.0,
-   "Speed": 105.0,
-   "Armor": 28.57,
-   "Critical Chance": 10.42,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 41847.0,
+   "Speed": 163.0,
+   "Armor": 47.34,
+   "Critical Chance": 74.29,
+   "Potency": 100.0,
+   "Tenacity": 52.0,
+   "Protection": 57732.0
   },
   "DENGAR": {
-   "Health": 17856.0,
-   "Speed": 103.0,
-   "Armor": 23.05,
-   "Critical Chance": 27.25,
-   "Potency": 11.0,
-   "Tenacity": 25.0,
-   "Protection": 13976.0
+   "Health": 33066.0,
+   "Speed": 129.0,
+   "Armor": 39.31,
+   "Critical Chance": 45.21,
+   "Potency": 51.0,
+   "Tenacity": 45.0,
+   "Protection": 43677.0
+  },
+  "DEPABILLABA": {
+   "Health": 12727.0,
+   "Speed": 134.0,
+   "Armor": 20.66,
+   "Critical Chance": 22.08,
+   "Potency": 6.0,
+   "Tenacity": 24.0,
+   "Protection": 12444.0
   },
   "DIRECTORKRENNIC": {
    "Health": 10300.0,
@@ -454,50 +724,123 @@
    "Tenacity": 29.0,
    "Protection": 7330.0
   },
+  "DISGUISEDCLONETROOPER": {
+   "Health": 7081.0,
+   "Speed": 128.0,
+   "Armor": 14.83,
+   "Critical Chance": 15.83,
+   "Potency": 3.0,
+   "Tenacity": 23.0,
+   "Protection": 0.0
+  },
+  "DROIDEKA": {
+   "Health": 55316.0,
+   "Speed": 103.0,
+   "Armor": 45.95,
+   "Critical Chance": 72.62,
+   "Potency": 43.0,
+   "Tenacity": 46.0,
+   "Protection": 51375.0
+  },
+  "EDRIOTWOTUBES": {
+   "Health": 5250.0,
+   "Speed": 140.0,
+   "Armor": 18.5,
+   "Critical Chance": 14.5,
+   "Potency": 11.0,
+   "Tenacity": 24.0
+  },
+  "EETHKOTH": {
+   "Health": 476.0,
+   "Speed": 100.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
+  "EIGHTHBROTHER": {
+   "Health": 33175.0,
+   "Speed": 186.0,
+   "Armor": 41.11,
+   "Critical Chance": 46.88,
+   "Potency": 23.0,
+   "Tenacity": 71.0,
+   "Protection": 57469.0
+  },
+  "EMBO": {
+   "Health": 7176.0,
+   "Speed": 123.0,
+   "Armor": 13.32,
+   "Critical Chance": 19.62,
+   "Tenacity": 17.0
+  },
   "EMPERORPALPATINE": {
-   "Health": 14633.0,
-   "Speed": 122.0,
-   "Armor": 16.5,
-   "Critical Chance": 19.08,
+   "Health": 31309.0,
+   "Speed": 142.0,
+   "Armor": 25.66,
+   "Critical Chance": 22.04,
    "Potency": 47.0,
-   "Tenacity": 31.0,
-   "Protection": 11750.0
+   "Tenacity": 34.0,
+   "Protection": 36719.0
+  },
+  "ENFYSNEST": {
+   "Health": 7102.0,
+   "Speed": 126.0,
+   "Armor": 12.85,
+   "Critical Chance": 23.71,
+   "Potency": 6.0,
+   "Tenacity": 19.0
+  },
+  "EPIXFINN": {
+   "Health": 54958.0,
+   "Speed": 183.0,
+   "Armor": 40.23,
+   "Critical Chance": 45.63,
+   "Potency": 37.0,
+   "Tenacity": 72.0,
+   "Protection": 29331.0
   },
   "EPIXPOE": {
-   "Health": 56374.0,
+   "Health": 57130.0,
    "Speed": 174.0,
-   "Armor": 43.86,
-   "Critical Chance": 44.38,
+   "Armor": 44.3,
+   "Critical Chance": 45.08,
    "Potency": 49.0,
    "Tenacity": 81.0,
    "Protection": 29331.0
   },
   "EWOKELDER": {
-   "Health": 10377.0,
-   "Speed": 98.0,
-   "Armor": 16.83,
-   "Critical Chance": 20.04,
-   "Potency": 0.0,
-   "Tenacity": 18.0,
-   "Protection": 0.0
+   "Health": 52997.0,
+   "Speed": 142.0,
+   "Armor": 42.65,
+   "Critical Chance": 50.42,
+   "Potency": 15.0,
+   "Tenacity": 49.0,
+   "Protection": 37419.0
   },
   "EWOKSCOUT": {
-   "Health": 6541.0,
+   "Health": 9745.0,
    "Speed": 119.0,
-   "Armor": 13.79,
-   "Critical Chance": 21.46,
-   "Potency": 0.0,
-   "Tenacity": 17.0,
-   "Protection": 0.0
+   "Armor": 18.53,
+   "Critical Chance": 25.83,
+   "Tenacity": 17.0
   },
   "EZRABRIDGERS3": {
-   "Health": 32714.0,
+   "Health": 46484.0,
    "Speed": 163.0,
-   "Armor": 41.38,
-   "Critical Chance": 49.38,
+   "Armor": 49.26,
+   "Critical Chance": 73.25,
    "Potency": 46.0,
    "Tenacity": 50.0,
    "Protection": 36160.0
+  },
+  "FENNECSHAND": {
+   "Health": 51925.0,
+   "Speed": 149.0,
+   "Armor": 45.44,
+   "Critical Chance": 52.29,
+   "Potency": 17.0,
+   "Tenacity": 63.0,
+   "Protection": 54640.0
   },
   "FIFTHBROTHER": {
    "Health": 52057.0,
@@ -509,76 +852,121 @@
    "Protection": 62219.0
   },
   "FINN": {
-   "Health": 14738.0,
-   "Speed": 107.0,
-   "Armor": 27.62,
-   "Critical Chance": 21.92,
-   "Potency": 1.0,
-   "Tenacity": 22.0,
-   "Protection": 9548.0
+   "Health": 54672.0,
+   "Speed": 139.0,
+   "Armor": 56.79,
+   "Critical Chance": 39.92,
+   "Potency": 45.0,
+   "Tenacity": 50.0,
+   "Protection": 54336.0
   },
   "FIRSTORDEREXECUTIONER": {
-   "Health": 20466.0,
-   "Speed": 111.0,
-   "Armor": 25.92,
-   "Critical Chance": 32.79,
-   "Potency": 33.0,
-   "Tenacity": 22.0,
-   "Protection": 34967.0
+   "Health": 48784.0,
+   "Speed": 131.0,
+   "Armor": 48.07,
+   "Critical Chance": 59.63,
+   "Potency": 52.0,
+   "Tenacity": 42.0,
+   "Protection": 43709.0
   },
   "FIRSTORDEROFFICERMALE": {
-   "Health": 9355.0,
-   "Speed": 137.0,
-   "Armor": 17.36,
-   "Critical Chance": 23.67,
-   "Potency": 15.0,
-   "Tenacity": 23.0,
-   "Protection": 8290.0
+   "Health": 52941.0,
+   "Speed": 165.0,
+   "Armor": 46.99,
+   "Critical Chance": 67.38,
+   "Potency": 43.0,
+   "Tenacity": 40.0,
+   "Protection": 41450.0
+  },
+  "FIRSTORDERSPECIALFORCESPILOT": {
+   "Health": 47402.0,
+   "Speed": 150.0,
+   "Armor": 42.7,
+   "Critical Chance": 51.46,
+   "Potency": 46.0,
+   "Tenacity": 41.0,
+   "Protection": 41043.0
   },
   "FIRSTORDERTIEPILOT": {
-   "Health": 2385.0,
-   "Speed": 100.0,
-   "Armor": 4.49,
-   "Critical Chance": 13.17,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 45299.0,
+   "Speed": 148.0,
+   "Armor": 41.11,
+   "Critical Chance": 79.92,
+   "Potency": 40.0,
+   "Tenacity": 50.0,
+   "Protection": 35571.0
   },
   "FIRSTORDERTROOPER": {
-   "Health": 16936.0,
-   "Speed": 111.0,
-   "Armor": 26.47,
-   "Critical Chance": 18.96,
-   "Potency": 0.0,
-   "Tenacity": 27.0,
-   "Protection": 9825.0
+   "Health": 57116.0,
+   "Speed": 136.0,
+   "Armor": 58.94,
+   "Critical Chance": 37.71,
+   "Potency": 28.0,
+   "Tenacity": 57.0,
+   "Protection": 54899.0
   },
   "FOSITHTROOPER": {
-   "Health": 628.0,
-   "Speed": 80.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.25,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 59368.0,
+   "Speed": 156.0,
+   "Armor": 46.45,
+   "Critical Chance": 45.96,
+   "Potency": 26.0,
+   "Tenacity": 63.0,
+   "Protection": 43709.0
   },
   "FULCRUMAHSOKA": {
-   "Health": 42102.0,
+   "Health": 43020.0,
    "Speed": 168.0,
-   "Armor": 41.11,
-   "Critical Chance": 75.5,
+   "Armor": 41.81,
+   "Critical Chance": 76.92,
    "Potency": 38.0,
    "Tenacity": 54.0,
    "Protection": 39500.0
   },
+  "GAMORREANGUARD": {
+   "Health": 57898.0,
+   "Speed": 138.0,
+   "Armor": 57.06,
+   "Critical Chance": 34.46,
+   "Potency": 52.0,
+   "Tenacity": 45.0,
+   "Protection": 63044.0
+  },
+  "GARSAXON": {
+   "Health": 32265.0,
+   "Speed": 147.0,
+   "Armor": 45.02,
+   "Critical Chance": 35.88,
+   "Potency": 42.0,
+   "Tenacity": 45.0,
+   "Protection": 38084.0
+  },
   "GENERALHUX": {
-   "Health": 5701.0,
-   "Speed": 120.0,
-   "Armor": 9.12,
-   "Critical Chance": 15.08,
+   "Health": 56809.0,
+   "Speed": 161.0,
+   "Armor": 40.84,
+   "Critical Chance": 34.96,
+   "Potency": 27.0,
+   "Tenacity": 103.0,
+   "Protection": 42670.0
+  },
+  "GENERALKENOBI": {
+   "Health": 56706.0,
+   "Speed": 147.0,
+   "Armor": 58.27,
+   "Critical Chance": 44.21,
    "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Tenacity": 54.0,
+   "Protection": 60219.0
+  },
+  "GENERALSKYWALKER": {
+   "Health": 14172.0,
+   "Speed": 128.0,
+   "Armor": 19.76,
+   "Critical Chance": 26.62,
+   "Potency": 0.0,
+   "Tenacity": 19.0,
+   "Protection": 5219.0
   },
   "GENERALSYNDULLA": {
    "Health": 40211.0,
@@ -595,113 +983,169 @@
    "Armor": 81.01,
    "Critical Chance": 11.79,
    "Potency": 3.0,
-   "Tenacity": 19.0,
-   "Protection": 0.0
+   "Tenacity": 19.0
   },
   "GEONOSIANSOLDIER": {
-   "Health": 7785.0,
+   "Health": 8847.0,
    "Speed": 100.0,
-   "Armor": 13.91,
-   "Critical Chance": 20.5,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 15.51,
+   "Critical Chance": 21.92,
+   "Tenacity": 15.0
   },
   "GEONOSIANSPY": {
-   "Health": 8842.0,
+   "Health": 10822.0,
    "Speed": 121.0,
-   "Armor": 14.26,
-   "Critical Chance": 29.12,
+   "Armor": 17.26,
+   "Critical Chance": 31.96,
    "Potency": 12.0,
    "Tenacity": 20.0,
    "Protection": 4538.0
   },
+  "GLLEIA": {
+   "Health": 76215.0,
+   "Speed": 372.0,
+   "Armor": 55.06,
+   "Critical Chance": 32.54,
+   "Potency": 63.0,
+   "Tenacity": 86.0,
+   "Protection": 63300.0
+  },
   "GOPHERANTS": {
-   "Health": 24095.0,
+   "Health": 25157.0,
    "Speed": 123.0,
-   "Armor": 32.72,
-   "Critical Chance": 32.21,
+   "Armor": 33.7,
+   "Critical Chance": 33.5,
    "Potency": 48.0,
    "Tenacity": 64.0,
    "Protection": 45975.0
   },
   "GRANDADMIRALTHRAWN": {
-   "Health": 13799.0,
-   "Speed": 148.0,
-   "Armor": 17.9,
-   "Critical Chance": 19.17,
-   "Potency": 9.0,
-   "Tenacity": 23.0,
-   "Protection": 3551.0
+   "Health": 33297.0,
+   "Speed": 170.0,
+   "Armor": 37.47,
+   "Critical Chance": 27.75,
+   "Potency": 35.0,
+   "Tenacity": 55.0,
+   "Protection": 42670.0
   },
   "GRANDMASTERYODA": {
-   "Health": 17967.0,
-   "Speed": 157.0,
-   "Armor": 23.52,
-   "Critical Chance": 23.5,
-   "Potency": 41.0,
-   "Tenacity": 29.0,
-   "Protection": 16325.0
+   "Health": 33753.0,
+   "Speed": 177.0,
+   "Armor": 31.85,
+   "Critical Chance": 28.42,
+   "Potency": 56.0,
+   "Tenacity": 39.0,
+   "Protection": 18937.0
   },
   "GRANDMOFFTARKIN": {
-   "Health": 17936.0,
-   "Speed": 134.0,
-   "Armor": 25.74,
-   "Critical Chance": 23.17,
-   "Potency": 33.0,
-   "Tenacity": 31.0,
+   "Health": 27156.0,
+   "Speed": 140.0,
+   "Armor": 26.68,
+   "Critical Chance": 28.04,
+   "Potency": 43.0,
+   "Tenacity": 41.0,
    "Protection": 29935.0
   },
+  "GREATMOTHERS": {
+   "Health": 45817.0,
+   "Speed": 176.0,
+   "Armor": 49.78,
+   "Critical Chance": 47.79,
+   "Potency": 49.0,
+   "Tenacity": 100.0,
+   "Protection": 61487.0
+  },
   "GREEDO": {
-   "Health": 8661.0,
-   "Speed": 122.0,
-   "Armor": 14.94,
-   "Critical Chance": 28.67,
-   "Potency": 18.0,
-   "Tenacity": 20.0,
-   "Protection": 7469.0
+   "Health": 44313.0,
+   "Speed": 154.0,
+   "Armor": 39.2,
+   "Critical Chance": 82.12,
+   "Potency": 39.0,
+   "Tenacity": 50.0,
+   "Protection": 37344.0
   },
   "GREEFKARGA": {
-   "Health": 19283.0,
-   "Speed": 134.0,
-   "Armor": 22.11,
-   "Critical Chance": 31.0,
-   "Potency": 3.0,
-   "Tenacity": 31.0,
-   "Protection": 27376.0
+   "Health": 40035.0,
+   "Speed": 172.0,
+   "Armor": 43.21,
+   "Critical Chance": 35.0,
+   "Potency": 31.0,
+   "Tenacity": 46.0,
+   "Protection": 49774.0
   },
   "GRIEVOUS": {
-   "Health": 64677.0,
+   "Health": 65739.0,
    "Speed": 129.0,
-   "Armor": 39.37,
-   "Critical Chance": 52.17,
+   "Armor": 40.17,
+   "Critical Chance": 53.58,
    "Potency": 31.0,
    "Tenacity": 42.0,
    "Protection": 48053.0
   },
+  "GUNGANPHALANX": {
+   "Health": 641.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "HANSOLO": {
+   "Health": 55185.0,
+   "Speed": 156.0,
+   "Armor": 46.18,
+   "Critical Chance": 99.12,
+   "Potency": 35.0,
+   "Tenacity": 35.0,
+   "Protection": 38628.0
+  },
   "HERASYNDULLAS3": {
-   "Health": 35154.0,
+   "Health": 48150.0,
    "Speed": 152.0,
-   "Armor": 39.37,
-   "Critical Chance": 24.33,
+   "Armor": 47.16,
+   "Critical Chance": 37.08,
    "Potency": 25.0,
    "Tenacity": 58.0,
    "Protection": 34153.0
   },
   "HERMITYODA": {
-   "Health": 4446.0,
-   "Speed": 105.0,
-   "Armor": 7.68,
-   "Critical Chance": 13.63,
-   "Potency": 0.0,
-   "Tenacity": 17.0,
-   "Protection": 0.0
+   "Health": 56725.0,
+   "Speed": 180.0,
+   "Armor": 50.33,
+   "Critical Chance": 36.92,
+   "Potency": 43.0,
+   "Tenacity": 60.0,
+   "Protection": 51532.0
+  },
+  "HK47": {
+   "Health": 740.0,
+   "Speed": 80.0,
+   "Armor": 44.44,
+   "Critical Chance": 10.38,
+   "Tenacity": 15.0
+  },
+  "HOTHHAN": {
+   "Health": 50692.0,
+   "Speed": 149.0,
+   "Armor": 49.1,
+   "Critical Chance": 68.5,
+   "Potency": 50.0,
+   "Tenacity": 50.0,
+   "Protection": 40740.0
+  },
+  "HOTHLEIA": {
+   "Health": 53404.0,
+   "Speed": 172.0,
+   "Armor": 48.48,
+   "Critical Chance": 77.33,
+   "Potency": 48.0,
+   "Tenacity": 47.0,
+   "Protection": 45835.0
   },
   "HOTHREBELSCOUT": {
-   "Health": 10068.0,
+   "Health": 12570.0,
    "Speed": 137.0,
-   "Armor": 17.01,
-   "Critical Chance": 22.5,
+   "Armor": 19.66,
+   "Critical Chance": 25.83,
    "Potency": 14.0,
    "Tenacity": 24.0,
    "Protection": 7308.0
@@ -714,6 +1158,22 @@
    "Potency": 12.0,
    "Tenacity": 18.0,
    "Protection": 10767.0
+  },
+  "HUMANTHUG": {
+   "Health": 52145.0,
+   "Speed": 152.0,
+   "Armor": 49.22,
+   "Critical Chance": 41.17,
+   "Potency": 49.0,
+   "Tenacity": 38.0,
+   "Protection": 41129.0
+  },
+  "HUNTERS3": {
+   "Health": 479.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
   },
   "IDENVERSIOEMPIRE": {
    "Health": 47879.0,
@@ -734,94 +1194,202 @@
    "Protection": 53271.0
   },
   "IG12": {
-   "Health": 26308.0,
-   "Speed": 151.0,
-   "Armor": 27.35,
-   "Critical Chance": 24.0,
-   "Potency": 39.0,
+   "Health": 71170.0,
+   "Speed": 171.0,
+   "Armor": 49.82,
+   "Critical Chance": 38.25,
+   "Potency": 84.0,
    "Tenacity": 53.0,
-   "Protection": 43579.0
+   "Protection": 53000.0
   },
   "IG86SENTINELDROID": {
-   "Health": 5745.0,
+   "Health": 10173.0,
    "Speed": 112.0,
-   "Armor": 14.7,
-   "Critical Chance": 22.08,
+   "Armor": 18.43,
+   "Critical Chance": 28.17,
    "Potency": 5.0,
-   "Tenacity": 19.0,
-   "Protection": 0.0
+   "Tenacity": 19.0
   },
   "IG88": {
-   "Health": 36412.0,
+   "Health": 41920.0,
    "Speed": 147.0,
-   "Armor": 31.27,
-   "Critical Chance": 56.54,
+   "Armor": 35.9,
+   "Critical Chance": 65.46,
    "Potency": 26.0,
    "Tenacity": 45.0,
    "Protection": 34991.0
   },
+  "IG90": {
+   "Health": 425.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.42,
+   "Tenacity": 15.0
+  },
+  "IMAGUNDI": {
+   "Health": 549.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "IMPERIALPROBEDROID": {
+   "Health": 512.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
+  "IMPERIALSUPERCOMMANDO": {
+   "Health": 609.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
+  "INQUISITORBARRISS": {
+   "Health": 425.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "ITHANO": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
   "JANGOFETT": {
-   "Health": 39515.0,
+   "Health": 44717.0,
    "Speed": 178.0,
-   "Armor": 36.03,
-   "Critical Chance": 62.42,
+   "Armor": 39.89,
+   "Critical Chance": 69.58,
    "Potency": 59.0,
    "Tenacity": 42.0,
    "Protection": 38100.0
   },
+  "JAWA": {
+   "Health": 45543.0,
+   "Speed": 153.0,
+   "Armor": 40.94,
+   "Critical Chance": 46.5,
+   "Potency": 33.0,
+   "Tenacity": 40.0,
+   "Protection": 39515.0
+  },
+  "JAWAENGINEER": {
+   "Health": 474.0,
+   "Speed": 100.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
   "JAWASCAVENGER": {
-   "Health": 480.0,
+   "Health": 498.0,
    "Speed": 100.0,
    "Armor": 28.57,
    "Critical Chance": 10.25,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Tenacity": 15.0
+  },
+  "JAXXON": {
+   "Health": 14289.0,
+   "Speed": 151.0,
+   "Armor": 19.96,
+   "Critical Chance": 34.83,
+   "Potency": 58.0,
+   "Tenacity": 27.0,
+   "Protection": 46186.0
   },
   "JEDIKNIGHTCONSULAR": {
-   "Health": 6080.0,
+   "Health": 8384.0,
    "Speed": 85.0,
-   "Armor": 9.51,
-   "Critical Chance": 15.04,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 12.73,
+   "Critical Chance": 17.04,
+   "Tenacity": 15.0
+  },
+  "JEDIKNIGHTGUARDIAN": {
+   "Health": 666.0,
+   "Speed": 80.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "JOLEEBINDO": {
+   "Health": 53637.0,
+   "Speed": 131.0,
+   "Armor": 51.32,
+   "Critical Chance": 51.12,
+   "Potency": 20.0,
+   "Tenacity": 39.0,
+   "Protection": 37448.0
+  },
+  "JUHANI": {
+   "Health": 809.0,
+   "Speed": 97.0,
+   "Armor": 44.44,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
   },
   "JYNERSO": {
-   "Health": 10738.0,
-   "Speed": 157.0,
-   "Armor": 17.15,
-   "Critical Chance": 27.29,
+   "Health": 47212.0,
+   "Speed": 183.0,
+   "Armor": 44.01,
+   "Critical Chance": 78.71,
    "Potency": 0.0,
-   "Tenacity": 28.0,
-   "Protection": 6447.0
+   "Tenacity": 37.0,
+   "Protection": 32234.0
   },
   "K2SO": {
-   "Health": 14571.0,
-   "Speed": 123.0,
-   "Armor": 19.38,
-   "Critical Chance": 19.54,
-   "Potency": 29.0,
-   "Tenacity": 21.0,
-   "Protection": 9546.0
+   "Health": 58409.0,
+   "Speed": 149.0,
+   "Armor": 59.2,
+   "Critical Chance": 39.04,
+   "Potency": 47.0,
+   "Tenacity": 51.0,
+   "Protection": 55431.0
   },
   "KANANJARRUSS3": {
-   "Health": 18327.0,
-   "Speed": 95.0,
-   "Armor": 27.02,
-   "Critical Chance": 28.96,
-   "Potency": 16.0,
-   "Tenacity": 20.0,
-   "Protection": 8900.0
+   "Health": 52763.0,
+   "Speed": 115.0,
+   "Armor": 48.9,
+   "Critical Chance": 48.54,
+   "Potency": 38.0,
+   "Tenacity": 50.0,
+   "Protection": 47800.0
+  },
+  "KELLERANBEQ": {
+   "Health": 31449.0,
+   "Speed": 160.0,
+   "Armor": 33.63,
+   "Critical Chance": 49.96,
+   "Potency": 48.0,
+   "Tenacity": 51.0,
+   "Protection": 64452.0
+  },
+  "KITFISTO": {
+   "Health": 725.0,
+   "Speed": 80.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
   },
   "KIX": {
    "Health": 451.0,
    "Speed": 108.0,
    "Armor": 28.57,
    "Critical Chance": 10.29,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Tenacity": 15.0
+  },
+  "KRRSANTAN": {
+   "Health": 57929.0,
+   "Speed": 165.0,
+   "Armor": 55.18,
+   "Critical Chance": 41.17,
+   "Potency": 68.0,
+   "Tenacity": 69.0,
+   "Protection": 67719.0
   },
   "KUIIL": {
    "Health": 40290.0,
@@ -832,101 +1400,168 @@
    "Tenacity": 64.0,
    "Protection": 40000.0
   },
+  "KXSECURITYDROID": {
+   "Health": 10341.0,
+   "Speed": 119.0,
+   "Armor": 16.28,
+   "Critical Chance": 19.92,
+   "Potency": 6.0,
+   "Tenacity": 17.0,
+   "Protection": 4982.0
+  },
+  "KYLEKATARN": {
+   "Health": 16453.0,
+   "Speed": 126.0,
+   "Armor": 22.21,
+   "Critical Chance": 28.04,
+   "Potency": 5.0,
+   "Tenacity": 24.0,
+   "Protection": 19910.0
+  },
   "KYLOREN": {
-   "Health": 20300.0,
-   "Speed": 116.0,
-   "Armor": 24.78,
-   "Critical Chance": 27.12,
-   "Potency": 27.0,
-   "Tenacity": 21.0,
-   "Protection": 15832.0
+   "Health": 47194.0,
+   "Speed": 148.0,
+   "Armor": 43.66,
+   "Critical Chance": 56.71,
+   "Potency": 50.0,
+   "Tenacity": 50.0,
+   "Protection": 43880.0
   },
   "KYLORENUNMASKED": {
-   "Health": 19034.0,
-   "Speed": 126.0,
-   "Armor": 26.0,
-   "Critical Chance": 21.79,
-   "Potency": 27.0,
-   "Tenacity": 22.0,
-   "Protection": 9095.0
+   "Health": 52696.0,
+   "Speed": 152.0,
+   "Armor": 55.5,
+   "Critical Chance": 42.17,
+   "Potency": 47.0,
+   "Tenacity": 50.0,
+   "Protection": 50975.0
+  },
+  "L3_37": {
+   "Health": 53340.0,
+   "Speed": 117.0,
+   "Armor": 57.37,
+   "Critical Chance": 43.92,
+   "Potency": 37.0,
+   "Tenacity": 45.0,
+   "Protection": 53593.0
+  },
+  "LOBOT": {
+   "Health": 51151.0,
+   "Speed": 140.0,
+   "Armor": 50.52,
+   "Critical Chance": 37.33,
+   "Potency": 40.0,
+   "Tenacity": 33.0,
+   "Protection": 41909.0
   },
   "LOGRAY": {
-   "Health": 585.0,
-   "Speed": 100.0,
-   "Armor": 28.57,
-   "Critical Chance": 10.25,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 38893.0,
+   "Speed": 147.0,
+   "Armor": 38.85,
+   "Critical Chance": 42.0,
+   "Potency": 53.0,
+   "Tenacity": 44.0,
+   "Protection": 37565.0
   },
   "LUKESKYWALKER": {
-   "Health": 34792.0,
+   "Health": 40300.0,
    "Speed": 145.0,
-   "Armor": 30.21,
-   "Critical Chance": 55.17,
+   "Armor": 35.05,
+   "Critical Chance": 64.12,
    "Potency": 50.0,
    "Tenacity": 35.0,
    "Protection": 36975.0
   },
+  "LUKESTARKILLER": {
+   "Health": 18720.0,
+   "Speed": 162.0,
+   "Armor": 31.49,
+   "Critical Chance": 40.33,
+   "Potency": 21.0,
+   "Tenacity": 63.0,
+   "Protection": 46186.0
+  },
   "LUMINARAUNDULI": {
-   "Health": 3637.0,
+   "Health": 9037.0,
    "Speed": 100.0,
-   "Armor": 10.93,
-   "Critical Chance": 14.71,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 15.84,
+   "Critical Chance": 22.29,
+   "Tenacity": 15.0
   },
   "MACEWINDU": {
-   "Health": 40936.0,
+   "Health": 49648.0,
    "Speed": 143.0,
-   "Armor": 36.97,
-   "Critical Chance": 27.42,
+   "Armor": 44.88,
+   "Critical Chance": 35.08,
    "Potency": 46.0,
    "Tenacity": 47.0,
-   "Protection": 41509.0
+   "Protection": 44959.0
   },
   "MAGMATROOPER": {
-   "Health": 5066.0,
+   "Health": 13004.0,
    "Speed": 100.0,
-   "Armor": 7.41,
-   "Critical Chance": 13.08,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Armor": 17.26,
+   "Critical Chance": 17.88,
+   "Tenacity": 15.0
   },
   "MAGNAGUARD": {
-   "Health": 629.0,
-   "Speed": 80.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.29,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 63731.0,
+   "Speed": 119.0,
+   "Armor": 57.74,
+   "Critical Chance": 48.71,
+   "Potency": 47.0,
+   "Tenacity": 40.0,
+   "Protection": 66012.0
+  },
+  "MARAJADE": {
+   "Health": 51367.0,
+   "Speed": 192.0,
+   "Armor": 42.07,
+   "Critical Chance": 57.29,
+   "Potency": 35.0,
+   "Tenacity": 74.0,
+   "Protection": 57732.0
+  },
+  "MARAJADESKYWALKER": {
+   "Health": 38284.0,
+   "Speed": 195.0,
+   "Armor": 40.56,
+   "Critical Chance": 48.42,
+   "Potency": 82.0,
+   "Tenacity": 78.0,
+   "Protection": 57609.0
+  },
+  "MASTERQUIGON": {
+   "Health": 47864.0,
+   "Speed": 185.0,
+   "Armor": 43.56,
+   "Critical Chance": 37.12,
+   "Potency": 101.0,
+   "Tenacity": 97.0,
+   "Protection": 57732.0
   },
   "MAUL": {
-   "Health": 7841.0,
-   "Speed": 94.0,
-   "Armor": 18.26,
-   "Critical Chance": 34.75,
-   "Potency": 0.0,
-   "Tenacity": 16.0,
-   "Protection": 7825.0
+   "Health": 16435.0,
+   "Speed": 100.0,
+   "Armor": 24.78,
+   "Critical Chance": 48.83,
+   "Tenacity": 24.0,
+   "Protection": 31302.0
   },
   "MERRIN": {
-   "Health": 3429.0,
-   "Speed": 100.0,
-   "Armor": 5.63,
-   "Critical Chance": 13.08,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 52257.0,
+   "Speed": 151.0,
+   "Armor": 45.72,
+   "Critical Chance": 35.75,
+   "Potency": 106.0,
+   "Tenacity": 115.0,
+   "Protection": 39132.0
   },
   "MOFFGIDEONS1": {
-   "Health": 7806.0,
+   "Health": 8166.0,
    "Speed": 148.0,
-   "Armor": 14.41,
-   "Critical Chance": 22.33,
+   "Armor": 14.14,
+   "Critical Chance": 22.62,
    "Potency": 3.0,
    "Tenacity": 20.0,
    "Protection": 9091.0
@@ -940,155 +1575,255 @@
    "Tenacity": 77.0,
    "Protection": 35092.0
   },
+  "MORGANELSBETH": {
+   "Health": 60437.0,
+   "Speed": 185.0,
+   "Armor": 55.09,
+   "Critical Chance": 46.96,
+   "Potency": 44.0,
+   "Tenacity": 72.0,
+   "Protection": 67719.0
+  },
+  "MOROFF": {
+   "Health": 5656.0,
+   "Speed": 125.0,
+   "Armor": 20.81,
+   "Critical Chance": 14.33,
+   "Potency": 4.0,
+   "Tenacity": 20.0
+  },
   "MOTHERTALZIN": {
-   "Health": 16636.0,
+   "Health": 17716.0,
    "Speed": 116.0,
-   "Armor": 19.66,
-   "Critical Chance": 17.0,
+   "Armor": 20.95,
+   "Critical Chance": 18.0,
    "Potency": 45.0,
    "Tenacity": 33.0,
    "Protection": 14037.0
   },
-  "NIGHTSISTERSPIRIT": {
-   "Health": 8109.0,
-   "Speed": 129.0,
-   "Armor": 15.49,
-   "Critical Chance": 24.88,
-   "Potency": 28.0,
-   "Tenacity": 24.0,
-   "Protection": 7152.0
+  "NIGHTSISTERACOLYTE": {
+   "Health": 568.0,
+   "Speed": 85.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
   },
-  "NIGHTSISTERZOMBIE": {
-   "Health": 4283.0,
-   "Speed": 80.0,
-   "Armor": 10.07,
-   "Critical Chance": 12.5,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
-  },
-  "NUTEGUNRAY": {
-   "Health": 489.0,
+  "NIGHTSISTERINITIATE": {
+   "Health": 626.0,
    "Speed": 100.0,
    "Armor": 34.78,
-   "Critical Chance": 10.42,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "NIGHTSISTERSPIRIT": {
+   "Health": 23065.0,
+   "Speed": 153.0,
+   "Armor": 24.96,
+   "Critical Chance": 36.88,
+   "Potency": 59.0,
+   "Tenacity": 33.0,
+   "Protection": 28607.0
+  },
+  "NIGHTSISTERZOMBIE": {
+   "Health": 13067.0,
+   "Speed": 80.0,
+   "Armor": 17.26,
+   "Critical Chance": 17.88,
+   "Tenacity": 15.0
+  },
+  "NIGHTTROOPER": {
+   "Health": 61105.0,
+   "Speed": 177.0,
+   "Armor": 43.96,
+   "Critical Chance": 50.12,
+   "Potency": 77.0,
+   "Tenacity": 42.0,
+   "Protection": 62219.0
+  },
+  "NINTHSISTER": {
+   "Health": 59895.0,
+   "Speed": 167.0,
+   "Armor": 55.78,
+   "Critical Chance": 41.5,
+   "Potency": 78.0,
+   "Tenacity": 68.0,
+   "Protection": 73450.0
+  },
+  "NUTEGUNRAY": {
+   "Health": 525.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.46,
+   "Tenacity": 15.0
   },
   "OLDBENKENOBI": {
-   "Health": 25278.0,
-   "Speed": 118.0,
-   "Armor": 40.11,
-   "Critical Chance": 26.96,
-   "Potency": 25.0,
-   "Tenacity": 35.0,
-   "Protection": 35497.0
+   "Health": 42702.0,
+   "Speed": 138.0,
+   "Armor": 57.8,
+   "Critical Chance": 36.12,
+   "Potency": 45.0,
+   "Tenacity": 55.0,
+   "Protection": 46678.0
   },
   "OMEGAS3": {
-   "Health": 51739.0,
+   "Health": 52819.0,
    "Speed": 137.0,
-   "Armor": 49.82,
-   "Critical Chance": 36.75,
+   "Armor": 50.33,
+   "Critical Chance": 37.71,
    "Potency": 13.0,
    "Tenacity": 123.0,
    "Protection": 57469.0
   },
   "OPERATIVE": {
-   "Health": 425.0,
-   "Speed": 97.0,
-   "Armor": 28.57,
-   "Critical Chance": 10.42,
+   "Health": 6273.0,
+   "Speed": 109.0,
+   "Armor": 10.53,
+   "Critical Chance": 17.04,
    "Potency": 0.0,
-   "Tenacity": 15.0,
+   "Tenacity": 17.0,
    "Protection": 0.0
   },
+  "PADAWANOBIWAN": {
+   "Health": 46353.0,
+   "Speed": 171.0,
+   "Armor": 49.78,
+   "Critical Chance": 62.46,
+   "Potency": 65.0,
+   "Tenacity": 41.0,
+   "Protection": 57732.0
+  },
   "PADAWANSABINE": {
-   "Health": 28403.0,
+   "Health": 31157.0,
    "Speed": 159.0,
-   "Armor": 42.8,
-   "Critical Chance": 40.83,
+   "Armor": 44.49,
+   "Critical Chance": 45.29,
    "Potency": 68.0,
    "Tenacity": 40.0,
    "Protection": 57469.0
   },
+  "PADMEAMIDALA": {
+   "Health": 41396.0,
+   "Speed": 178.0,
+   "Armor": 40.56,
+   "Critical Chance": 52.71,
+   "Potency": 63.0,
+   "Tenacity": 60.0,
+   "Protection": 54690.0
+  },
+  "PAO": {
+   "Health": 8806.0,
+   "Speed": 100.0,
+   "Armor": 15.51,
+   "Critical Chance": 22.04,
+   "Tenacity": 15.0
+  },
   "PAPLOO": {
-   "Health": 17015.0,
-   "Speed": 102.0,
-   "Armor": 25.22,
-   "Critical Chance": 23.17,
-   "Potency": 17.0,
-   "Tenacity": 25.0,
-   "Protection": 15379.0
+   "Health": 55571.0,
+   "Speed": 128.0,
+   "Armor": 54.19,
+   "Critical Chance": 43.12,
+   "Potency": 55.0,
+   "Tenacity": 43.0,
+   "Protection": 52459.0
+  },
+  "PAZVIZSLA": {
+   "Health": 58428.0,
+   "Speed": 157.0,
+   "Armor": 55.28,
+   "Critical Chance": 40.58,
+   "Potency": 78.0,
+   "Tenacity": 68.0,
+   "Protection": 67719.0
   },
   "PHASMA": {
-   "Health": 16662.0,
-   "Speed": 115.0,
-   "Armor": 22.02,
-   "Critical Chance": 23.17,
-   "Potency": 28.0,
-   "Tenacity": 28.0,
-   "Protection": 8377.0
+   "Health": 46976.0,
+   "Speed": 141.0,
+   "Armor": 47.16,
+   "Critical Chance": 57.58,
+   "Potency": 53.0,
+   "Tenacity": 48.0,
+   "Protection": 42300.0
   },
   "PLOKOON": {
-   "Health": 582.0,
-   "Speed": 80.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.29,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 57072.0,
+   "Speed": 134.0,
+   "Armor": 50.6,
+   "Critical Chance": 38.17,
+   "Potency": 42.0,
+   "Tenacity": 44.0,
+   "Protection": 48744.0
   },
   "POE": {
-   "Health": 14761.0,
-   "Speed": 137.0,
-   "Armor": 22.96,
-   "Critical Chance": 25.96,
-   "Potency": 10.0,
-   "Tenacity": 25.0,
-   "Protection": 7739.0
+   "Health": 51119.0,
+   "Speed": 170.0,
+   "Armor": 50.72,
+   "Critical Chance": 51.67,
+   "Potency": 48.0,
+   "Tenacity": 44.0,
+   "Protection": 44658.0
   },
   "POGGLETHELESSER": {
-   "Health": 9153.0,
+   "Health": 10233.0,
    "Speed": 106.0,
-   "Armor": 13.21,
-   "Critical Chance": 17.67,
-   "Potency": 0.0,
-   "Tenacity": 16.0,
-   "Protection": 0.0
+   "Armor": 14.6,
+   "Critical Chance": 18.67,
+   "Tenacity": 16.0
+  },
+  "PRINCESSKNEESAA": {
+   "Health": 43127.0,
+   "Speed": 178.0,
+   "Armor": 51.06,
+   "Critical Chance": 78.17,
+   "Potency": 40.0,
+   "Tenacity": 77.0,
+   "Protection": 57732.0
   },
   "PRINCESSLEIA": {
-   "Health": 37571.0,
+   "Health": 40325.0,
    "Speed": 184.0,
-   "Armor": 34.98,
-   "Critical Chance": 61.17,
+   "Armor": 37.16,
+   "Critical Chance": 65.67,
    "Potency": 49.0,
    "Tenacity": 45.0,
    "Protection": 37066.0
   },
+  "QIRA": {
+   "Health": 550.0,
+   "Speed": 110.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.46,
+   "Tenacity": 15.0
+  },
+  "QUIGGOLD": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
   "QUIGONJINN": {
-   "Health": 9164.0,
-   "Speed": 137.0,
-   "Armor": 14.77,
-   "Critical Chance": 17.46,
-   "Potency": 30.0,
-   "Tenacity": 23.0,
-   "Protection": 6647.0
+   "Health": 13466.0,
+   "Speed": 143.0,
+   "Armor": 18.11,
+   "Critical Chance": 20.04,
+   "Potency": 48.0,
+   "Tenacity": 24.0,
+   "Protection": 14623.0
   },
   "R2D2_LEGENDARY": {
-   "Health": 17351.0,
-   "Speed": 145.0,
-   "Armor": 19.76,
-   "Critical Chance": 22.88,
-   "Potency": 33.0,
-   "Tenacity": 38.0,
-   "Protection": 16258.0
+   "Health": 61331.0,
+   "Speed": 177.0,
+   "Armor": 40.67,
+   "Critical Chance": 44.54,
+   "Potency": 53.0,
+   "Tenacity": 56.0,
+   "Protection": 36950.0
   },
   "R5D4": {
-   "Health": 29054.0,
+   "Health": 30116.0,
    "Speed": 170.0,
-   "Armor": 31.12,
-   "Critical Chance": 25.58,
+   "Armor": 32.07,
+   "Critical Chance": 26.58,
    "Potency": 40.0,
    "Tenacity": 65.0,
    "Protection": 46040.0
@@ -1103,94 +1838,137 @@
    "Protection": 49775.0
   },
   "RANGERZEB": {
-   "Health": 28145.0,
+   "Health": 29513.0,
    "Speed": 160.0,
-   "Armor": 38.02,
-   "Critical Chance": 27.71,
+   "Armor": 38.85,
+   "Critical Chance": 28.58,
    "Potency": 40.0,
    "Tenacity": 81.0,
    "Protection": 49775.0
   },
   "REMNANTSNOWCOMMANDER": {
-   "Health": 35755.0,
+   "Health": 37141.0,
    "Speed": 133.0,
-   "Armor": 41.38,
-   "Critical Chance": 19.12,
+   "Armor": 42.18,
+   "Critical Chance": 20.12,
    "Potency": 49.0,
    "Tenacity": 65.0,
    "Protection": 49775.0
   },
   "RESISTANCEPILOT": {
-   "Health": 9186.0,
-   "Speed": 115.0,
-   "Armor": 20.21,
-   "Critical Chance": 27.46,
-   "Potency": 14.0,
-   "Tenacity": 18.0,
-   "Protection": 6938.0
+   "Health": 44386.0,
+   "Speed": 140.0,
+   "Armor": 42.02,
+   "Critical Chance": 75.87,
+   "Potency": 63.0,
+   "Tenacity": 43.0,
+   "Protection": 34693.0
   },
   "RESISTANCETROOPER": {
-   "Health": 8980.0,
-   "Speed": 121.0,
-   "Armor": 16.9,
-   "Critical Chance": 27.21,
-   "Potency": 10.0,
-   "Tenacity": 24.0,
-   "Protection": 7275.0
+   "Health": 40880.0,
+   "Speed": 154.0,
+   "Armor": 45.35,
+   "Critical Chance": 77.38,
+   "Potency": 48.0,
+   "Tenacity": 43.0,
+   "Protection": 36378.0
   },
   "REY": {
-   "Health": 10492.0,
-   "Speed": 143.0,
-   "Armor": 19.66,
-   "Critical Chance": 29.58,
+   "Health": 43996.0,
+   "Speed": 184.0,
+   "Armor": 43.16,
+   "Critical Chance": 72.79,
    "Potency": 5.0,
-   "Tenacity": 22.0,
-   "Protection": 6872.0
+   "Tenacity": 28.0,
+   "Protection": 34360.0
+  },
+  "REYJEDITRAINING": {
+   "Health": 14522.0,
+   "Speed": 140.0,
+   "Armor": 24.87,
+   "Critical Chance": 29.04,
+   "Potency": 3.0,
+   "Tenacity": 18.0,
+   "Protection": 3399.0
   },
   "ROSETICO": {
-   "Health": 520.0,
-   "Speed": 100.0,
-   "Armor": 34.78,
-   "Critical Chance": 10.33,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Health": 45192.0,
+   "Speed": 161.0,
+   "Armor": 42.95,
+   "Critical Chance": 62.5,
+   "Potency": 54.0,
+   "Tenacity": 32.0,
+   "Protection": 36103.0
   },
   "ROYALGUARD": {
-   "Health": 15598.0,
+   "Health": 19342.0,
    "Speed": 110.0,
-   "Armor": 21.57,
-   "Critical Chance": 19.42,
+   "Armor": 24.15,
+   "Critical Chance": 21.58,
    "Potency": 10.0,
    "Tenacity": 27.0,
    "Protection": 10812.0
   },
   "SABINEWRENS3": {
-   "Health": 36162.0,
+   "Health": 49932.0,
    "Speed": 171.0,
-   "Armor": 39.94,
-   "Critical Chance": 54.5,
+   "Armor": 48.23,
+   "Critical Chance": 78.38,
    "Potency": 42.0,
    "Tenacity": 45.0,
    "Protection": 35300.0
   },
+  "SAVAGEOPRESS": {
+   "Health": 674.0,
+   "Speed": 100.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.33,
+   "Tenacity": 15.0
+  },
   "SAWGERRERA": {
-   "Health": 51950.0,
+   "Health": 53480.0,
    "Speed": 181.0,
-   "Armor": 51.02,
-   "Critical Chance": 36.12,
+   "Armor": 51.61,
+   "Critical Chance": 37.08,
    "Potency": 50.0,
    "Tenacity": 66.0,
    "Protection": 48900.0
   },
   "SCARIFREBEL": {
-   "Health": 11632.0,
+   "Health": 22640.0,
    "Speed": 109.0,
-   "Armor": 24.7,
-   "Critical Chance": 16.42,
-   "Potency": 20.0,
-   "Tenacity": 29.0,
-   "Protection": 10450.0
+   "Armor": 25.83,
+   "Critical Chance": 21.54,
+   "Potency": 28.0,
+   "Tenacity": 31.0,
+   "Protection": 16720.0
+  },
+  "SCORCH": {
+   "Health": 8163.0,
+   "Speed": 115.0,
+   "Armor": 11.4,
+   "Critical Chance": 15.33,
+   "Potency": 0.0,
+   "Tenacity": 17.0,
+   "Protection": 0.0
+  },
+  "SCOUTTROOPER_V3": {
+   "Health": 50601.0,
+   "Speed": 185.0,
+   "Armor": 54.61,
+   "Critical Chance": 73.12,
+   "Potency": 108.0,
+   "Tenacity": 62.0,
+   "Protection": 50738.0
+  },
+  "SECONDSISTER": {
+   "Health": 42211.0,
+   "Speed": 186.0,
+   "Armor": 43.21,
+   "Critical Chance": 21.88,
+   "Potency": 38.0,
+   "Tenacity": 67.0,
+   "Protection": 56950.0
   },
   "SEVENTHSISTER": {
    "Health": 33618.0,
@@ -1201,6 +1979,24 @@
    "Tenacity": 54.0,
    "Protection": 45975.0
   },
+  "SHAAKTI": {
+   "Health": 57280.0,
+   "Speed": 187.0,
+   "Armor": 50.94,
+   "Critical Chance": 80.17,
+   "Potency": 18.0,
+   "Tenacity": 52.0,
+   "Protection": 47590.0
+  },
+  "SHINHATI": {
+   "Health": 32259.0,
+   "Speed": 176.0,
+   "Armor": 41.75,
+   "Critical Chance": 42.12,
+   "Potency": 65.0,
+   "Tenacity": 40.0,
+   "Protection": 57732.0
+  },
   "SHORETROOPER": {
    "Health": 20742.0,
    "Speed": 111.0,
@@ -1210,113 +2006,164 @@
    "Tenacity": 25.0,
    "Protection": 17322.0
   },
+  "SITHASSASSIN": {
+   "Health": 7785.0,
+   "Speed": 142.0,
+   "Armor": 13.91,
+   "Critical Chance": 22.75,
+   "Potency": 11.0,
+   "Tenacity": 21.0
+  },
   "SITHTROOPER": {
-   "Health": 21819.0,
+   "Health": 23349.0,
    "Speed": 95.0,
-   "Armor": 24.6,
-   "Critical Chance": 24.71,
+   "Armor": 26.0,
+   "Critical Chance": 25.71,
    "Potency": 37.0,
    "Tenacity": 31.0,
    "Protection": 39372.0
   },
   "SMUGGLERCHEWBACCA": {
-   "Health": 18608.0,
-   "Speed": 96.0,
-   "Armor": 23.42,
-   "Critical Chance": 24.75,
-   "Potency": 22.0,
-   "Tenacity": 21.0,
-   "Protection": 15936.0
+   "Health": 54206.0,
+   "Speed": 122.0,
+   "Armor": 49.26,
+   "Critical Chance": 46.33,
+   "Potency": 48.0,
+   "Tenacity": 46.0,
+   "Protection": 49800.0
   },
   "SMUGGLERHAN": {
-   "Health": 11142.0,
-   "Speed": 139.0,
-   "Armor": 18.92,
-   "Critical Chance": 29.92,
-   "Potency": 9.0,
-   "Tenacity": 19.0,
-   "Protection": 7788.0
+   "Health": 46974.0,
+   "Speed": 165.0,
+   "Armor": 41.43,
+   "Critical Chance": 72.33,
+   "Potency": 47.0,
+   "Tenacity": 43.0,
+   "Protection": 38940.0
   },
   "SNOWTROOPER": {
-   "Health": 14265.0,
+   "Health": 16425.0,
    "Speed": 92.0,
-   "Armor": 19.35,
-   "Critical Chance": 25.83,
+   "Armor": 20.76,
+   "Critical Chance": 27.21,
    "Potency": 8.0,
    "Tenacity": 22.0,
    "Protection": 7413.0
   },
+  "STAP": {
+   "Health": 8771.0,
+   "Speed": 164.0,
+   "Armor": 14.03,
+   "Critical Chance": 22.67,
+   "Potency": 3.0,
+   "Tenacity": 26.0,
+   "Protection": 11062.0
+  },
   "STORMTROOPER": {
-   "Health": 11264.0,
+   "Health": 15008.0,
    "Speed": 107.0,
-   "Armor": 17.01,
-   "Critical Chance": 23.79,
+   "Armor": 20.26,
+   "Critical Chance": 26.12,
    "Potency": 10.0,
    "Tenacity": 20.0,
    "Protection": 9668.0
   },
+  "STORMTROOPERCONCEPT": {
+   "Health": 23459.0,
+   "Speed": 121.0,
+   "Armor": 34.31,
+   "Critical Chance": 21.46,
+   "Potency": 49.0,
+   "Tenacity": 51.0,
+   "Protection": 37331.0
+  },
   "STORMTROOPERHAN": {
-   "Health": 20754.0,
-   "Speed": 126.0,
-   "Armor": 29.67,
-   "Critical Chance": 38.46,
+   "Health": 35520.0,
+   "Speed": 146.0,
+   "Armor": 41.7,
+   "Critical Chance": 46.92,
    "Potency": 26.0,
-   "Tenacity": 28.0,
-   "Protection": 36235.0
+   "Tenacity": 48.0,
+   "Protection": 45294.0
+  },
+  "STORMTROOPERLUKE": {
+   "Health": 479.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
   },
   "SUNFAC": {
-   "Health": 20838.0,
+   "Health": 26214.0,
    "Speed": 109.0,
-   "Armor": 25.31,
-   "Critical Chance": 22.46,
-   "Potency": 26.0,
-   "Tenacity": 29.0,
-   "Protection": 21232.0
+   "Armor": 32.79,
+   "Critical Chance": 26.67,
+   "Potency": 39.0,
+   "Tenacity": 35.0,
+   "Protection": 28336.0
+  },
+  "T3_M4": {
+   "Health": 43007.0,
+   "Speed": 146.0,
+   "Armor": 31.78,
+   "Critical Chance": 36.96,
+   "Potency": 47.0,
+   "Tenacity": 37.0,
+   "Protection": 46418.0
   },
   "TALIA": {
-   "Health": 10089.0,
+   "Health": 12951.0,
    "Speed": 103.0,
-   "Armor": 18.03,
-   "Critical Chance": 18.96,
+   "Armor": 20.46,
+   "Critical Chance": 21.29,
    "Potency": 29.0,
    "Tenacity": 24.0,
    "Protection": 7887.0
   },
   "TARFFUL": {
-   "Health": 20011.0,
+   "Health": 22765.0,
    "Speed": 169.0,
-   "Armor": 27.27,
-   "Critical Chance": 23.83,
+   "Armor": 29.6,
+   "Critical Chance": 25.83,
    "Potency": 28.0,
    "Tenacity": 56.0,
    "Protection": 49775.0
   },
   "TEEBO": {
-   "Health": 11933.0,
-   "Speed": 112.0,
-   "Armor": 16.5,
-   "Critical Chance": 20.46,
-   "Potency": 8.0,
-   "Tenacity": 21.0,
-   "Protection": 3736.0
+   "Health": 51475.0,
+   "Speed": 138.0,
+   "Armor": 50.37,
+   "Critical Chance": 40.88,
+   "Potency": 49.0,
+   "Tenacity": 45.0,
+   "Protection": 51107.0
   },
   "THEMANDALORIAN": {
-   "Health": 20963.0,
-   "Speed": 144.0,
-   "Armor": 27.6,
-   "Critical Chance": 37.17,
-   "Potency": 44.0,
-   "Tenacity": 38.0,
-   "Protection": 30480.0
+   "Health": 40041.0,
+   "Speed": 164.0,
+   "Armor": 33.42,
+   "Critical Chance": 60.62,
+   "Potency": 64.0,
+   "Tenacity": 68.0,
+   "Protection": 38100.0
   },
   "THEMANDALORIANBESKARARMOR": {
-   "Health": 35876.0,
-   "Speed": 138.0,
-   "Armor": 37.84,
-   "Critical Chance": 45.83,
+   "Health": 37912.0,
+   "Speed": 144.0,
+   "Armor": 37.9,
+   "Critical Chance": 45.88,
    "Potency": 28.0,
    "Tenacity": 74.0,
-   "Protection": 41712.0
+   "Protection": 52140.0
+  },
+  "THERONIN": {
+   "Health": 30245.0,
+   "Speed": 168.0,
+   "Armor": 39.72,
+   "Critical Chance": 30.08,
+   "Potency": 39.0,
+   "Tenacity": 54.0,
+   "Protection": 68635.0
   },
   "TIEFIGHTERPILOT": {
    "Health": 10589.0,
@@ -1328,22 +2175,75 @@
    "Protection": 11891.0
   },
   "TUSKENRAIDER": {
-   "Health": 550.0,
+   "Health": 604.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "TUSKENSHAMAN": {
+   "Health": 559.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "UGNAUGHT": {
+   "Health": 481.0,
    "Speed": 100.0,
    "Armor": 28.57,
-   "Critical Chance": 10.21,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "UNDERCOVERLANDO": {
+   "Health": 55397.0,
+   "Speed": 158.0,
+   "Armor": 54.96,
+   "Critical Chance": 47.5,
+   "Potency": 50.0,
+   "Tenacity": 39.0,
+   "Protection": 62194.0
+  },
+  "URORRURRR": {
+   "Health": 53056.0,
+   "Speed": 167.0,
+   "Armor": 43.56,
+   "Critical Chance": 52.29,
+   "Potency": 40.0,
+   "Tenacity": 46.0,
+   "Protection": 44897.0
   },
   "VADER": {
-   "Health": 26646.0,
-   "Speed": 121.0,
-   "Armor": 32.79,
-   "Critical Chance": 27.75,
-   "Potency": 31.0,
-   "Tenacity": 33.0,
-   "Protection": 39883.0
+   "Health": 46088.0,
+   "Speed": 141.0,
+   "Armor": 50.49,
+   "Critical Chance": 50.29,
+   "Potency": 50.0,
+   "Tenacity": 43.0,
+   "Protection": 47828.0
+  },
+  "VADERDUELSEND": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.29,
+   "Tenacity": 15.0
+  },
+  "VANE": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "VANGUARDTEMPLEGUARD": {
+   "Health": 15245.0,
+   "Speed": 118.0,
+   "Armor": 20.76,
+   "Critical Chance": 24.46,
+   "Potency": 6.0,
+   "Tenacity": 22.0,
+   "Protection": 12444.0
   },
   "VEERS": {
    "Health": 9191.0,
@@ -1354,50 +2254,119 @@
    "Tenacity": 25.0,
    "Protection": 7713.0
   },
-  "WAMPA": {
-   "Health": 640.0,
-   "Speed": 100.0,
+  "VEL": {
+   "Health": 605.0,
+   "Speed": 105.0,
    "Armor": 34.78,
-   "Critical Chance": 10.29,
-   "Potency": 0.0,
-   "Tenacity": 15.0,
-   "Protection": 0.0
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "VISASMARR": {
+   "Health": 506.0,
+   "Speed": 75.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.46,
+   "Tenacity": 15.0
+  },
+  "WAMPA": {
+   "Health": 50126.0,
+   "Speed": 147.0,
+   "Armor": 47.85,
+   "Critical Chance": 48.62,
+   "Potency": 50.0,
+   "Tenacity": 50.0,
+   "Protection": 43747.0
   },
   "WEDGEANTILLES": {
-   "Health": 11004.0,
-   "Speed": 110.0,
-   "Armor": 17.26,
-   "Critical Chance": 31.0,
-   "Potency": 17.0,
-   "Tenacity": 24.0,
-   "Protection": 6107.0
+   "Health": 32382.0,
+   "Speed": 130.0,
+   "Armor": 41.0,
+   "Critical Chance": 64.33,
+   "Potency": 38.0,
+   "Tenacity": 47.0,
+   "Protection": 30534.0
   },
   "WICKET": {
-   "Health": 7697.0,
-   "Speed": 134.0,
-   "Armor": 13.79,
-   "Critical Chance": 30.5,
+   "Health": 39243.0,
+   "Speed": 166.0,
+   "Armor": 40.06,
+   "Critical Chance": 72.58,
    "Potency": 0.0,
-   "Tenacity": 23.0,
-   "Protection": 7747.0
+   "Tenacity": 42.0,
+   "Protection": 38734.0
+  },
+  "YODACHEWBACCA": {
+   "Health": 479.0,
+   "Speed": 105.0,
+   "Armor": 28.57,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
+  },
+  "YODADSV": {
+   "Health": 44922.0,
+   "Speed": 178.0,
+   "Armor": 45.77,
+   "Critical Chance": 42.75,
+   "Potency": 38.0,
+   "Tenacity": 45.0,
+   "Protection": 57732.0
+  },
+  "YOUNGCHEWBACCA": {
+   "Health": 776.0,
+   "Speed": 110.0,
+   "Armor": 40.0,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
   },
   "YOUNGHAN": {
-   "Health": 13360.0,
+   "Health": 17500.0,
    "Speed": 125.0,
-   "Armor": 20.36,
-   "Critical Chance": 33.67,
+   "Armor": 25.57,
+   "Critical Chance": 39.5,
    "Potency": 37.0,
    "Tenacity": 24.0,
    "Protection": 29407.0
   },
+  "YOUNGLANDO": {
+   "Health": 40856.0,
+   "Speed": 161.0,
+   "Armor": 38.61,
+   "Critical Chance": 78.12,
+   "Potency": 48.0,
+   "Tenacity": 41.0,
+   "Protection": 36344.0
+  },
+  "ZAMWESELL": {
+   "Health": 540.0,
+   "Speed": 100.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.42,
+   "Tenacity": 15.0
+  },
   "ZEBS3": {
-   "Health": 15941.0,
-   "Speed": 115.0,
-   "Armor": 26.51,
-   "Critical Chance": 28.25,
-   "Potency": 16.0,
-   "Tenacity": 21.0,
-   "Protection": 8288.0
+   "Health": 51529.0,
+   "Speed": 135.0,
+   "Armor": 49.06,
+   "Critical Chance": 53.12,
+   "Potency": 48.0,
+   "Tenacity": 40.0,
+   "Protection": 44740.0
+  },
+  "ZORIIBLISS_V2": {
+   "Health": 52117.0,
+   "Speed": 170.0,
+   "Armor": 46.32,
+   "Critical Chance": 36.88,
+   "Potency": 61.0,
+   "Tenacity": 54.0,
+   "Protection": 62219.0
+  },
+  "ZUCKUSS": {
+   "Health": 605.0,
+   "Speed": 105.0,
+   "Armor": 34.78,
+   "Critical Chance": 10.25,
+   "Tenacity": 15.0
   }
  }
 }

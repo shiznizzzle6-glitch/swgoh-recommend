@@ -62,6 +62,15 @@
   "max": 3,
   "modes": []
  },
+ "basicskill_GLMANDOGROGU": {
+  "name": "Twin Strike",
+  "char": "GLMANDOGROGU",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 3,
+  "modes": []
+ },
  "basicskill_GLREY": {
   "name": "Relentless Advance",
   "char": "GLREY",
@@ -211,6 +220,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "basicskill_generalmerrick": {
+  "name": "Twenty-four and Counting",
+  "char": "GENERALMERRICK",
+  "z": false,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "TB"
+  ]
  },
  "leaderskill_50RT": {
   "name": "Spare Parts",
@@ -523,6 +543,17 @@
   "max": 8,
   "modes": []
  },
+ "leaderskill_EMBOANDKEIBU": {
+  "name": "Business Is Business",
+  "char": "EMBOANDKEIBU",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
+ },
  "leaderskill_EMPERORPALPATINE": {
   "name": "Emperor of the Galactic Empire",
   "char": "EMPERORPALPATINE",
@@ -602,6 +633,15 @@
  "leaderskill_GLLEIA": {
   "name": "I Know",
   "char": "GLLEIA",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 3,
+  "modes": []
+ },
+ "leaderskill_GLMANDOGROGU": {
+  "name": "Clan of Two",
+  "char": "GLMANDOGROGU",
   "z": true,
   "o": false,
   "u": false,
@@ -1275,6 +1315,15 @@
   "max": 8,
   "modes": []
  },
+ "specialskill_BAILORGANA02": {
+  "name": "Alderaanian Resolve",
+  "char": "BAILORGANA",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 8,
+  "modes": []
+ },
  "specialskill_BATCHERS302": {
   "name": "Ferocious Bite",
   "char": "BATCHERS3",
@@ -1562,6 +1611,26 @@
   "max": 8,
   "modes": []
  },
+ "specialskill_EMBOANDKEIBU01": {
+  "name": "Kyuzo Hat Trick",
+  "char": "EMBOANDKEIBU",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 8,
+  "modes": []
+ },
+ "specialskill_EMBOANDKEIBU02": {
+  "name": "Flush Out the Quarry",
+  "char": "EMBOANDKEIBU",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "TB"
+  ]
+ },
  "specialskill_EZRABRIDGERS301": {
   "name": "Flourish",
   "char": "EZRABRIDGERS3",
@@ -1668,6 +1737,24 @@
  "specialskill_GLLEIA02": {
   "name": "Tactical Offensive",
   "char": "GLLEIA",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 3,
+  "modes": []
+ },
+ "specialskill_GLMANDOGROGU01": {
+  "name": "The Old Protect the Young",
+  "char": "GLMANDOGROGU",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 3,
+  "modes": []
+ },
+ "specialskill_GLMANDOGROGU02": {
+  "name": "Bring You In Warm or Cold",
+  "char": "GLMANDOGROGU",
   "z": true,
   "o": false,
   "u": false,
@@ -1966,6 +2053,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "specialskill_JYNERSOUNDERCOVER01": {
+  "name": "Get This Over With",
+  "char": "JYNERSOUNDERCOVER",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
  },
  "specialskill_KANANJARRUSS302": {
   "name": "Total Defense",
@@ -2659,6 +2757,15 @@
   "max": 1,
   "modes": []
  },
+ "ultimateability_glmandogrogu": {
+  "name": "Fire Up the Drives",
+  "char": "GLMANDOGROGU",
+  "z": false,
+  "o": false,
+  "u": true,
+  "max": 1,
+  "modes": []
+ },
  "ultimateability_glrey": {
   "name": "Heir to the Jedi",
   "char": "GLREY",
@@ -2741,6 +2848,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "uniqueskill_ADELPHIRANGER01": {
+  "name": "Rodian Ranger",
+  "char": "ADELPHIRANGER",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
  },
  "uniqueskill_ADMIRALPIETT01": {
   "name": "The Emperor's Trap",
@@ -2829,6 +2947,26 @@
    "GAC"
   ]
  },
+ "uniqueskill_B1MERCDROID01": {
+  "name": "Mercenary Gotra",
+  "char": "B1MERCDROID",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 8,
+  "modes": []
+ },
+ "uniqueskill_B1MERCDROID02": {
+  "name": "Droid Mercenary",
+  "char": "B1MERCDROID",
+  "z": false,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
+ },
  "uniqueskill_B2SUPERBATTLEDROID02": {
   "name": "Reactive Protocol",
   "char": "B2SUPERBATTLEDROID",
@@ -2875,6 +3013,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "uniqueskill_BAILORGANA01": {
+  "name": "Hope for a Better Dawn",
+  "char": "BAILORGANA",
+  "z": false,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
  },
  "uniqueskill_BARRISSOFFEE01": {
   "name": "Swift Recovery",
@@ -3570,6 +3719,17 @@
    "TW"
   ]
  },
+ "uniqueskill_EDRIOTWOTUBES01": {
+  "name": "No Pain All Gain",
+  "char": "EDRIOTWOTUBES",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "TW"
+  ]
+ },
  "uniqueskill_EMBO01": {
   "name": "Way of the Kyuzo",
   "char": "EMBO",
@@ -3577,6 +3737,17 @@
   "o": true,
   "u": false,
   "max": 9,
+  "modes": [
+   "TW"
+  ]
+ },
+ "uniqueskill_EMBOANDKEIBU": {
+  "name": "Soldier of Fortune",
+  "char": "EMBOANDKEIBU",
+  "z": false,
+  "o": true,
+  "u": false,
+  "max": 3,
   "modes": [
    "TW"
   ]
@@ -3688,7 +3859,7 @@
  },
  "uniqueskill_GALACTICLEGEND01": {
   "name": "Galactic Legend",
-  "char": "SITHPALPATINE",
+  "char": "SUPREMELEADERKYLOREN",
   "z": true,
   "o": false,
   "u": false,
@@ -3704,6 +3875,17 @@
   "max": 8,
   "modes": [
    "TB"
+  ]
+ },
+ "uniqueskill_GENERALDRAVEN02": {
+  "name": "Active Operation",
+  "char": "GENERALDRAVEN",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "TW"
   ]
  },
  "uniqueskill_GENERALHUX01": {
@@ -3783,6 +3965,15 @@
  "uniqueskill_GLLEIA01": {
   "name": "Forever Our Princess",
   "char": "GLLEIA",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 3,
+  "modes": []
+ },
+ "uniqueskill_GLMANDOGROGU01": {
+  "name": "Bound by Creed",
+  "char": "GLMANDOGROGU",
   "z": true,
   "o": false,
   "u": false,
@@ -4154,6 +4345,28 @@
    "TW"
   ]
  },
+ "uniqueskill_JYNERSOUNDERCOVER01": {
+  "name": "Rebellions are Built on Hope",
+  "char": "JYNERSOUNDERCOVER",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
+ },
+ "uniqueskill_JYNERSOUNDERCOVER02": {
+  "name": "Time To Fight Is Now",
+  "char": "JYNERSOUNDERCOVER",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
+ },
  "uniqueskill_K2SO02": {
   "name": "Reprogrammed Imperial Droid",
   "char": "K2SO",
@@ -4483,6 +4696,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "uniqueskill_MOROFF01": {
+  "name": "Hired Gun's Honor",
+  "char": "MOROFF",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "GAC"
+  ]
  },
  "uniqueskill_MOTHERTALZIN01": {
   "name": "Plaguebearer",
@@ -4848,6 +5072,17 @@
   "u": false,
   "max": 8,
   "modes": []
+ },
+ "uniqueskill_SERGEANTMELSHI01": {
+  "name": "Shadow Operations",
+  "char": "SERGEANTMELSHI",
+  "z": true,
+  "o": true,
+  "u": false,
+  "max": 8,
+  "modes": [
+   "TW"
+  ]
  },
  "uniqueskill_SHAAKTI01": {
   "name": "Heightened Reflexes",
@@ -5354,6 +5589,15 @@
  "uniqueskill_ct21040802": {
   "name": "Domino Squad",
   "char": "CT210408",
+  "z": true,
+  "o": false,
+  "u": false,
+  "max": 8,
+  "modes": []
+ },
+ "uniqueskill_generalmerrick01": {
+  "name": "Rarefied Air Cavalry of Virujansi",
+  "char": "GENERALMERRICK",
   "z": true,
   "o": false,
   "u": false,

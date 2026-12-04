@@ -2,6 +2,7 @@
  "4LOM": [
   "Bounty Hunter",
   "Droid",
+  "Droid Destruction Raid",
   "Leader",
   "Scoundrel"
  ],
@@ -14,8 +15,12 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
+ ],
+ "ADELPHIRANGER": [
+  "Droid Destruction Raid",
+  "New Republic",
+  "Rebel"
  ],
  "ADMINISTRATORLANDO": [
   "Leader",
@@ -57,8 +62,7 @@
  ],
  "APPO": [
   "Clone Trooper",
-  "Empire",
-  "Order 66 Raid"
+  "Empire"
  ],
  "ARC170CLONESERGEANT": [
   "Clone Trooper",
@@ -79,6 +83,7 @@
  ],
  "ASAJJDARKDISCIPLE": [
   "Bounty Hunter",
+  "Droid Destruction Raid",
   "Leader",
   "Nightsister",
   "Unaligned Force User"
@@ -98,6 +103,12 @@
  "B1BATTLEDROIDV2": [
   "Droid",
   "Separatist"
+ ],
+ "B1MERCDROID": [
+  "Droid",
+  "Droid Destruction Raid",
+  "Hutt Cartel",
+  "Mercenary"
  ],
  "B2SUPERBATTLEDROID": [
   "Droid",
@@ -128,12 +139,14 @@
   "Clone Trooper",
   "Galactic Republic"
  ],
+ "BAILORGANA": [
+  "Rebel"
+ ],
  "BARRISSOFFEE": [
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "BASTILASHAN": [
   "Jedi",
@@ -145,8 +158,7 @@
   "Sith Empire"
  ],
  "BATCHERS3": [
-  "Bad Batch",
-  "Order 66 Raid"
+  "Bad Batch"
  ],
  "BAYLANSKOLL": [
   "Leader",
@@ -170,6 +182,7 @@
   "Rebel Fighter"
  ],
  "BISHOP": [
+  "Droid Destruction Raid",
   "New Republic"
  ],
  "BISTAN": [
@@ -222,7 +235,6 @@
   "Scoundrel"
  ],
  "BRUTUS": [
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
@@ -326,7 +338,6 @@
  ],
  "CAPTAINSILVO": [
   "Leader",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Unaligned Force User"
@@ -344,6 +355,7 @@
  ],
  "CARSONTEVA": [
   "Constable",
+  "Droid Destruction Raid",
   "Leader",
   "New Republic",
   "Rebel"
@@ -358,6 +370,7 @@
   "Rogue One"
  ],
  "CASSIANUNDERCOVER": [
+  "Droid Destruction Raid",
   "Leader",
   "Rebel",
   "Rebel Fighter"
@@ -399,6 +412,7 @@
   "Spectre"
  ],
  "CINTA": [
+  "Droid Destruction Raid",
   "Rebel",
   "Rebel Fighter"
  ],
@@ -448,8 +462,7 @@
   "Sith"
  ],
  "CROSSHAIRS3": [
-  "Bad Batch",
-  "Order 66 Raid"
+  "Bad Batch"
  ],
  "CT210408": [
   "501st",
@@ -487,6 +500,7 @@
   "Sith"
  ],
  "DARTHJARJAR": [
+  "Droid Destruction Raid",
   "Gungan",
   "Leader",
   "Sith"
@@ -544,6 +558,7 @@
   "Nightsister"
  ],
  "DEDRAMEERO": [
+  "Droid Destruction Raid",
   "Empire",
   "ISB"
  ],
@@ -556,8 +571,7 @@
  "DEPABILLABA": [
   "Galactic Republic",
   "Jedi",
-  "Jedi Vanguard",
-  "Order 66 Raid"
+  "Jedi Vanguard"
  ],
  "DIRECTORKRENNIC": [
   "Empire",
@@ -566,8 +580,7 @@
  ],
  "DISGUISEDCLONETROOPER": [
   "Clone Trooper",
-  "Empire",
-  "Order 66 Raid"
+  "Empire"
  ],
  "DOCTORAPHRA": [
   "Leader",
@@ -582,12 +595,16 @@
   "Cargo Ship",
   "Old Republic"
  ],
+ "EDRIOTWOTUBES": [
+  "Mercenary",
+  "Rebel",
+  "Rebel Fighter"
+ ],
  "EETHKOTH": [
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "EIGHTHBROTHER": [
   "Empire",
@@ -596,6 +613,13 @@
   "Unaligned Force User"
  ],
  "EMBO": [
+  "Bounty Hunter",
+  "Hutt Cartel",
+  "Leader",
+  "Mercenary",
+  "Scoundrel"
+ ],
+ "EMBOANDKEIBU": [
   "Bounty Hunter",
   "Hutt Cartel",
   "Leader",
@@ -612,7 +636,6 @@
   "Sith"
  ],
  "ENFYSNEST": [
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Smuggler"
@@ -697,6 +720,10 @@
  "GAUNTLETSTARFIGHTER": [
   "Empire"
  ],
+ "GENERALDRAVEN": [
+  "Rebel",
+  "Rebel Fighter"
+ ],
  "GENERALHUX": [
   "First Order",
   "Fleet Commander",
@@ -707,6 +734,10 @@
   "Galactic Republic",
   "Jedi",
   "Leader"
+ ],
+ "GENERALMERRICK": [
+  "Rebel",
+  "Rebel Fighter"
  ],
  "GENERALSKYWALKER": [
   "501st",
@@ -758,7 +789,6 @@
  "GLHONDO": [
   "Galactic Legend",
   "Leader",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Smuggler"
@@ -768,6 +798,16 @@
   "Leader",
   "Rebel"
  ],
+ "GLMANDOGROGU": [
+  "Bounty Hunter",
+  "Droid Destruction Raid",
+  "Galactic Legend",
+  "Leader",
+  "Mandalorian",
+  "New Republic",
+  "Scoundrel",
+  "Unaligned Force User"
+ ],
  "GLREY": [
   "Galactic Legend",
   "Leader",
@@ -775,6 +815,7 @@
   "Unaligned Force User"
  ],
  "GOPHERANTS": [
+  "Droid Destruction Raid",
   "Mandalorian",
   "New Republic",
   "Unaligned Force User"
@@ -803,8 +844,7 @@
  "GRANDMOFFTARKIN": [
   "Empire",
   "Fleet Commander",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "GREATMOTHERS": [
   "Leader",
@@ -851,7 +891,6 @@
  ],
  "HONDO": [
   "Mercenary",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Smuggler"
@@ -883,8 +922,7 @@
  ],
  "HUNTERS3": [
   "Bad Batch",
-  "Mercenary",
-  "Order 66 Raid"
+  "Mercenary"
  ],
  "HUYANG": [
   "Droid",
@@ -923,6 +961,7 @@
  "IG90": [
   "Bounty Hunter",
   "Droid",
+  "Droid Destruction Raid",
   "Leader",
   "Scoundrel"
  ],
@@ -930,8 +969,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "IMPERIALPROBEDROID": [
   "Droid",
@@ -943,6 +981,7 @@
   "Mandalorian"
  ],
  "INQUISITORBARRISS": [
+  "Droid Destruction Raid",
   "Empire",
   "Inquisitorius",
   "Leader",
@@ -950,7 +989,6 @@
  ],
  "ITHANO": [
   "Leader",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
@@ -982,6 +1020,7 @@
   "Jawa"
  ],
  "JAXXON": [
+  "Droid Destruction Raid",
   "Mercenary",
   "Scoundrel",
   "Smuggler"
@@ -994,14 +1033,12 @@
  "JEDIKNIGHTCONSULAR": [
   "Galactic Republic",
   "Jedi",
-  "Jedi Vanguard",
-  "Order 66 Raid"
+  "Jedi Vanguard"
  ],
  "JEDIKNIGHTGUARDIAN": [
   "Galactic Republic",
   "Jedi",
-  "Jedi Vanguard",
-  "Order 66 Raid"
+  "Jedi Vanguard"
  ],
  "JEDIKNIGHTLUKE": [
   "Jedi",
@@ -1022,8 +1059,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "JEDISTARFIGHTERAHSOKATANO": [
   "Galactic Republic",
@@ -1040,8 +1076,7 @@
  "JOCASTANU": [
   "Galactic Republic",
   "Jedi",
-  "Jedi Vanguard",
-  "Order 66 Raid"
+  "Jedi Vanguard"
  ],
  "JOLEEBINDO": [
   "Jedi",
@@ -1053,6 +1088,11 @@
  ],
  "JYNERSO": [
   "Leader",
+  "Rebel",
+  "Rebel Fighter",
+  "Rogue One"
+ ],
+ "JYNERSOUNDERCOVER": [
   "Rebel",
   "Rebel Fighter",
   "Rogue One"
@@ -1072,8 +1112,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "KIADIMUNDI": [
   "Galactic Republic",
@@ -1083,16 +1122,15 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "KIX": [
   "Clone Trooper",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
  "KLEYA": [
+  "Droid Destruction Raid",
   "Rebel",
   "Rebel Fighter"
  ],
@@ -1109,6 +1147,7 @@
  ],
  "KXSECURITYDROID": [
   "Droid",
+  "Droid Destruction Raid",
   "Empire",
   "ISB"
  ],
@@ -1156,6 +1195,7 @@
   "Rebel"
  ],
  "LUKESTARKILLER": [
+  "Droid Destruction Raid",
   "Rebel",
   "Unaligned Force User"
  ],
@@ -1163,8 +1203,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "LUTHENRAEL": [
   "Rebel",
@@ -1185,6 +1224,7 @@
   "Separatist"
  ],
  "MAJORPARTAGAZ": [
+  "Droid Destruction Raid",
   "Empire",
   "ISB",
   "Leader"
@@ -1198,6 +1238,7 @@
   "Unaligned Force User"
  ],
  "MARAJADESKYWALKER": [
+  "Droid Destruction Raid",
   "Jedi",
   "New Republic"
  ],
@@ -1219,6 +1260,7 @@
   "Sith"
  ],
  "MAULHATEFUELED": [
+  "Droid Destruction Raid",
   "Unaligned Force User"
  ],
  "MAULS7": [
@@ -1228,7 +1270,6 @@
  ],
  "MAZKANATA": [
   "Leader",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Smuggler",
@@ -1277,6 +1318,11 @@
  "MORGANELSBETH": [
   "Nightsister"
  ],
+ "MOROFF": [
+  "Mercenary",
+  "Rebel",
+  "Rebel Fighter"
+ ],
  "MOTHERTALZIN": [
   "Leader",
   "Nightsister"
@@ -1315,13 +1361,11 @@
  ],
  "OMEGAS3": [
   "Bad Batch",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "OPERATIVE": [
   "Clone Trooper",
-  "Empire",
-  "Order 66 Raid"
+  "Empire"
  ],
  "OUTRIDER": [
   "Cargo Ship",
@@ -1366,8 +1410,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "POE": [
   "Leader",
@@ -1400,7 +1443,6 @@
   "Leader"
  ],
  "QUIGGOLD": [
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
@@ -1408,8 +1450,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "R2D2_LEGENDARY": [
   "Droid",
@@ -1419,15 +1460,18 @@
  ],
  "R5D4": [
   "Droid",
+  "Droid Destruction Raid",
   "New Republic",
   "Rebel",
   "Rebel Fighter"
  ],
  "RACCOON": [
+  "Droid Destruction Raid",
   "Hutt Cartel",
   "Leader"
  ],
  "RANGERZEB": [
+  "Droid Destruction Raid",
   "New Republic"
  ],
  "RANGETROOPER": [
@@ -1444,6 +1488,7 @@
   "Scoundrel"
  ],
  "REMNANTSNOWCOMMANDER": [
+  "Droid Destruction Raid",
   "Empire",
   "Imperial Remnant",
   "Imperial Trooper",
@@ -1483,7 +1528,6 @@
  "SANASTARROS": [
   "Leader",
   "Mercenary",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel",
   "Smuggler"
@@ -1509,8 +1553,7 @@
  ],
  "SCORCH": [
   "Clone Trooper",
-  "Empire",
-  "Order 66 Raid"
+  "Empire"
  ],
  "SCOUTTROOPER_V3": [
   "Empire",
@@ -1528,6 +1571,11 @@
   "Leader",
   "Unaligned Force User"
  ],
+ "SERGEANTMELSHI": [
+  "Rebel",
+  "Rebel Fighter",
+  "Rogue One"
+ ],
  "SEVENTHSISTER": [
   "Empire",
   "Inquisitorius",
@@ -1538,8 +1586,7 @@
   "Galactic Republic",
   "Jedi",
   "Jedi Vanguard",
-  "Leader",
-  "Order 66 Raid"
+  "Leader"
  ],
  "SHINHATI": [
   "Mercenary",
@@ -1588,7 +1635,6 @@
  ],
  "SM33": [
   "Droid",
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
@@ -1622,6 +1668,7 @@
   "Imperial Trooper"
  ],
  "STORMTROOPERCONCEPT": [
+  "Droid Destruction Raid",
   "Empire",
   "Imperial Trooper"
  ],
@@ -1631,6 +1678,7 @@
   "Scoundrel"
  ],
  "STORMTROOPERLUKE": [
+  "Droid Destruction Raid",
   "Leader",
   "Rebel"
  ],
@@ -1680,6 +1728,7 @@
   "Scoundrel"
  ],
  "THERONIN": [
+  "Droid Destruction Raid",
   "Sith"
  ],
  "THIRDSISTER": [
@@ -1773,19 +1822,18 @@
   "Sith"
  ],
  "VADERDUELSEND": [
+  "Droid Destruction Raid",
   "Empire",
   "Sith"
  ],
  "VANE": [
-  "Order 66 Raid",
   "Pirate",
   "Scoundrel"
  ],
  "VANGUARDTEMPLEGUARD": [
   "Galactic Republic",
   "Jedi",
-  "Jedi Vanguard",
-  "Order 66 Raid"
+  "Jedi Vanguard"
  ],
  "VEERS": [
   "Empire",
@@ -1793,6 +1841,7 @@
   "Leader"
  ],
  "VEL": [
+  "Droid Destruction Raid",
   "Rebel",
   "Rebel Fighter"
  ],
@@ -1816,8 +1865,7 @@
  ],
  "WRECKERS3": [
   "Bad Batch",
-  "Mercenary",
-  "Order 66 Raid"
+  "Mercenary"
  ],
  "XANADUBLOOD": [
   "Bounty Hunter",
@@ -1836,11 +1884,13 @@
   "Resistance"
  ],
  "YODACHEWBACCA": [
+  "Droid Destruction Raid",
   "Galactic Republic",
   "Jedi",
   "Wookiee"
  ],
  "YODADSV": [
+  "Droid Destruction Raid",
   "Sith"
  ],
  "YOUNGCHEWBACCA": [
@@ -1888,6 +1938,7 @@
  ],
  "ZUCKUSS": [
   "Bounty Hunter",
+  "Droid Destruction Raid",
   "Leader",
   "Scoundrel",
   "Unaligned Force User"
