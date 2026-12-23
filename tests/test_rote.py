@@ -74,6 +74,16 @@ def test_only_units_the_mission_names_are_required():
     assert not unit_step("B", None, m).required
 
 
+def test_omicron_note_uses_the_games_tier_scale():
+    # Comlink reports a maxed 8-tier ability as 6.
+    ability = "uniqueskill_JAXXON01"
+    jaxxon = unit("JAXXON")
+    jaxxon.skills = {ability: 6}
+    assert not rote._lacks_tb_omicron(jaxxon, "JAXXON")
+    jaxxon.skills = {ability: 5}
+    assert rote._lacks_tb_omicron(jaxxon, "JAXXON")
+
+
 # --- Packing teams into a phase ---
 
 def test_no_unit_is_used_twice():

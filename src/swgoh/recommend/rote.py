@@ -25,6 +25,7 @@ from ..models import Player, Unit
 from ..names import display_name
 from ..rote import journey_units
 from ..rote import missions as bundled_missions
+from .zetas import COMLINK_TIER_OFFSET
 
 PHASES = (1, 2, 3, 4, 5, 6)
 
@@ -279,7 +280,10 @@ def _lacks_tb_omicron(unit: Unit | None, base_id: str) -> bool:
     if not wanted:
         return False  # nothing we can check, so don't raise a false alarm
     skills = unit.skills if unit else {}
-    return not any(is_omicron_learned(defs[i], skills.get(i, 0)) for i in wanted)
+    # Comlink counts tiers lower than the scale the definitions use; lift before comparing.
+    return not any(
+        i in skills and is_omicron_learned(defs[i], skills[i] + COMLINK_TIER_OFFSET) for i in wanted
+    )
 
 
 def _team_option(
