@@ -9,7 +9,7 @@
   <div class="team">
     {% for u in t.units %}
       <span class="u{% if not u.owned %} lock{% elif not u.ready %} need{% endif %}">
-        {{ u.name }} <small>{{ u.now_label }}</small>
+        {% if loop.first and t.units|length > 1 %}<b class="ld">{{ 'Capital ship' if u.is_ship else 'Leader' }}</b> {% endif %}{{ u.name }} <small>{{ u.now_label }}</small>
         {% if u.todo %}<span class="do">{{ u.todo|join(' · ') }}</span>{% endif %}
       </span>
     {% endfor %}
@@ -32,6 +32,9 @@
       <span class="badge">effort {{ '%g' % s.effort }}</span>
       {% if s.adds_mission %}<span class="badge speed">{{ s.ready_after }} of {{ report.summary.total }} covered</span>{% endif %}
     </div>
+    {% if s.team.units|length > 1 %}
+      <div class="row"><strong>{{ 'Capital ship' if s.team.units[0].is_ship else 'Leader' }}:</strong> {{ s.team.units[0].name }}</div>
+    {% endif %}
     <ul class="issues">
       {% for u in s.team.todo %}
         <li><strong>{{ u.name }}</strong>: {{ u.todo|join(', then ') }}
@@ -140,7 +143,9 @@
   {% endfor %}
 
   <p class="note">
-    <strong>How to read this.</strong> "Ready" means every unit meets the game's 7★ and relic floors, not that a win is certain.
+    <strong>How to read this.</strong> The leader (or capital ship) is the one the recorded winners used.
+    The order of the other units doesn't mean anything, so ship lists don't say which to start and which to hold as reinforcements.
+    "Ready" means every unit meets the game's 7★ and relic floors, not that a win is certain.
     Effort is a rough score for comparing teams (later gear and relic levels cost more), not a count of materials.
     Odds are estimated from recorded clears and lowered when your relics are below what winners used; mods aren't included.
     Teams and clear rates come from <a href="{{ source.source }}" rel="noopener">Holotables</a>, collected {{ source.fetched }}.

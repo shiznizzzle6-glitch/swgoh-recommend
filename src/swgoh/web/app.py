@@ -468,6 +468,7 @@ def api_rote(
                 }
                 for u in t.units
             ],
+            "leader": t.units[0].base_id,
             "odds": t.odds,
             "record": [t.full, t.attempts],
             "effort": t.effort,

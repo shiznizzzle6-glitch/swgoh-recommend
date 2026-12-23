@@ -228,6 +228,12 @@ def test_every_phase_renders(client):
         assert "Holotables" in page.text
 
 
+def test_page_names_the_leader_of_each_team(client):
+    page = client.get(f"/rote?ally_code={CODE}&phase=1").text
+    assert "<strong>Leader:</strong>" in page
+    assert "<strong>Capital ship:</strong>" in page
+
+
 def test_ticking_a_mission_shows_up_on_the_page(client):
     mid = data.missions()[0]["id"]
     r = client.post("/api/rote/win", json={"ally_code": CODE, "mission": mid, "won": True})
