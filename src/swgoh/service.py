@@ -14,6 +14,7 @@ from .recommend import (
     GuildReport,
     ModReport,
     RelicReport,
+    RoteReport,
     SliceReport,
     SquadReport,
     TonightBoard,
@@ -26,12 +27,14 @@ from .recommend import (
     analyze_guild,
     analyze_relics,
     analyze_roster,
+    analyze_rote,
     analyze_slicing,
     analyze_squads,
     analyze_zetas,
     build_tonight_board,
     load_priority_config,
 )
+from .rote_progress import RoteSnapshot, load_progress, load_wins, record_progress
 from .sources import build_source
 from .sources.cache import FileCache
 
@@ -132,6 +135,21 @@ class SwgohService:
             query=query,
             squad=squad,
         )
+
+    def rote_page(
+        self, ally_code: str | None = None, phase: int | None = None
+    ) -> tuple[RoteReport, list[RoteSnapshot]]:
+        """The Rise of the Empire roadmap plus how readiness has grown over time."""
+        player = self.get_player(ally_code)
+        data_dir = self.settings.data_dir
+        report = analyze_rote(player, phase, load_wins(data_dir, player.ally_code))
+        record_progress(
+            data_dir,
+            player.ally_code,
+            ready={p.phase: p.ready for p in report.phases},
+            effort={p.phase: p.effort for p in report.phases},
+        )
+        return report, load_progress(data_dir, player.ally_code)
 
     def arena_status(self, ally_code: str | None = None) -> ArenaStatus:
         player = self.get_player(ally_code)

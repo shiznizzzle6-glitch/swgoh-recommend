@@ -27,6 +27,7 @@ from .fleet import FleetReport, analyze_fleet
 from .mods import ModReport, UnitModReport, analyze_roster, load_priority_config
 from .plan import Highlight, PlanCategory, PlanItem, TonightBoard, build_tonight_board
 from .relics import RelicReport, RelicTarget, analyze_relics
+from .rote import RoteReport, analyze_rote
 from .slicing import SliceCandidate, SliceReport, analyze_slicing
 from .squads import SquadReport, analyze_squads
 from .zetas import AbilityTarget, ZetaReport, analyze_zetas
@@ -61,6 +62,8 @@ __all__ = [
     "RelicReport",
     "RelicTarget",
     "analyze_relics",
+    "RoteReport",
+    "analyze_rote",
     "SliceReport",
     "SliceCandidate",
     "analyze_slicing",

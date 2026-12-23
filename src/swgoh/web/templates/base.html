@@ -23,7 +23,7 @@
     header h1 { margin: 0; font-size: 1.3rem; letter-spacing: .5px; }
     header .accent { color: var(--accent); }
     header .muted { color: var(--muted); font-size: .9rem; }
-    nav.nav { display: flex; gap: .3rem; }
+    nav.nav { display: flex; flex-wrap: wrap; gap: .3rem; }
     nav.nav a { color: var(--muted); text-decoration: none; padding: .3rem .7rem;
       border-radius: 8px; border: 1px solid var(--line); font-size: .9rem; }
     nav.nav a:hover { color: var(--text); background: var(--panel); }
@@ -184,6 +184,39 @@
     .bearer .txt { flex-basis:100%; color:var(--muted); font-size:.84rem; line-height:1.45; }
     .gear { font-variant-numeric:tabular-nums; font-size:.75rem; color:var(--muted); }
     .locked { color:var(--warn); font-size:.72rem; font-weight:700; }
+    /* Rise of the Empire roadmap */
+    .phases { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:.6rem;
+      margin:0 0 1.4rem; }
+    a.phase { background:var(--panel); border:1px solid var(--line); border-radius:10px;
+      padding:.6rem .8rem; color:var(--text); text-decoration:none; }
+    a.phase:hover { background:var(--panel2); }
+    a.phase.on { border-color:var(--accent); }
+    a.phase .k { color:var(--muted); font-size:.75rem; }
+    a.phase .v { font-weight:700; font-size:1.1rem; font-variant-numeric:tabular-nums; }
+    .bar > i.won { background:var(--good); }
+    .mission { background:var(--panel); border:1px solid var(--line); border-radius:12px;
+      padding:.8rem 1rem; margin-bottom:.7rem; }
+    .mission .top { display:flex; gap:.6rem; align-items:baseline; flex-wrap:wrap; }
+    .mission .nm { font-weight:700; }
+    .mission label { display:inline-flex; gap:.4rem; align-items:center; cursor:pointer;
+      font-size:.85rem; color:var(--muted); }
+    .mission label input { width:1.1rem; height:1.1rem; accent-color:var(--good); cursor:pointer; }
+    .mission .row { margin-top:.5rem; font-size:.9rem; }
+    .mission summary { cursor:pointer; color:var(--muted); font-size:.85rem; margin-top:.5rem; }
+    .st.won, .st.ready { background:rgba(70,209,158,.15); color:var(--good); }
+    .st.build { background:rgba(255,176,32,.15); color:var(--warn); }
+    .st.unlock { background:rgba(255,107,107,.14); color:var(--bad); }
+    .st.unknown { background:rgba(147,160,200,.12); color:var(--muted); }
+    .team { display:flex; flex-wrap:wrap; gap:.35rem; margin-top:.35rem; }
+    .team .u { background:var(--panel2); border:1px solid var(--line); border-radius:8px;
+      padding:.2rem .55rem; font-size:.84rem; }
+    .team .u.need { border-color:rgba(255,176,32,.55); }
+    .team .u.lock { border-color:rgba(255,107,107,.55); }
+    .team .u small { color:var(--muted); }
+    .team .u .do { color:var(--warn); font-size:.78rem; }
+    .team .u.lock .do { color:var(--bad); }
+    #save-error { background:rgba(255,107,107,.12); border:1px solid var(--bad); border-radius:10px;
+      padding:.6rem .9rem; margin:0 0 1rem; }
     .nobearer { color:var(--bad); font-size:.88rem; padding:.3rem 0; }
   </style>
 </head>
@@ -196,6 +229,7 @@
       <a href="/fleet{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Fleet</a>
       <a href="/squads{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Squads</a>
       <a href="/guild{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Guild</a>
+      <a href="/rote{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">ROTE</a>
       <a href="/defense{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Defense</a>
       <a href="/gear{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Gear</a>
       <a href="/relics{% if ally_code %}?ally_code={{ ally_code }}{% endif %}">Relics</a>

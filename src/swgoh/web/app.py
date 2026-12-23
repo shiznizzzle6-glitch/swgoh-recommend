@@ -6,9 +6,13 @@ from pathlib import Path
 from fastapi import FastAPI, Query, Request
 from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
+from pydantic import BaseModel
 
 from ..config import get_settings
 from ..recommend.counters import TOOLS
+from ..rote import data_source as rote_source
+from ..rote import mission_ids as rote_mission_ids
+from ..rote_progress import set_win
 from ..service import SwgohService
 from ..trials import trial_label, trials
 from .charts import rank_trend_svg
@@ -417,6 +421,126 @@ def api_relics(ally_code: str | None = Query(default=None)) -> JSONResponse:
             "others": [t_json(t) for t in report.others],
         }
     )
+
+
+@app.get("/rote", response_class=HTMLResponse)
+def rote(
+    request: Request,
+    ally_code: str | None = Query(default=None),
+    phase: int | None = Query(default=None, ge=1, le=6),
+) -> HTMLResponse:
+    settings = get_settings()
+    code = ally_code or settings.ally_code
+    if not code:
+        return templates.TemplateResponse(
+            request, "setup.html", {"data_source": settings.data_source}
+        )
+    try:
+        report, history = _service().rote_page(code, phase)
+    except Exception as exc:
+        return templates.TemplateResponse(
+            request, "error.html", {"ally_code": code, "error": str(exc)}, status_code=502
+        )
+    return templates.TemplateResponse(
+        request,
+        "rote.html",
+        {"report": report, "history": history, "source": rote_source(), "ally_code": code},
+    )
+
+
+@app.get("/api/rote")
+def api_rote(
+    ally_code: str | None = Query(default=None),
+    phase: int | None = Query(default=None, ge=1, le=6),
+) -> JSONResponse:
+    report, _ = _service().rote_page(ally_code, phase)
+
+    def team_json(t):
+        return t and {
+            "units": [
+                {
+                    "base_id": u.base_id,
+                    "name": u.name,
+                    "now": u.now_label,
+                    "todo": u.todo,
+                    "later_phases": u.later_phases,
+                    "required": u.required,
+                }
+                for u in t.units
+            ],
+            "odds": t.odds,
+            "record": [t.full, t.attempts],
+            "effort": t.effort,
+            "missing_omicrons": t.missing_omicrons,
+        }
+
+    def step_json(s):
+        return {
+            "mission": s.plan.id,
+            "title": s.plan.title,
+            "effort": s.effort,
+            "gain": s.gain,
+            "ready_after": s.ready_after,
+            "team": team_json(s.team),
+        }
+
+    return JSONResponse(
+        {
+            "player": report.player_name,
+            "ally_code": report.ally_code,
+            "phase": report.phase,
+            "focus_phase": report.focus_phase,
+            "phases": [
+                {
+                    "phase": p.phase,
+                    "missions": p.total,
+                    "won": p.won,
+                    "ready": p.ready,
+                    "points_ready": p.points_ready,
+                    "points_total": p.points_total,
+                    "effort": p.effort,
+                }
+                for p in report.phases
+            ],
+            "missions": [
+                {
+                    "id": m.id,
+                    "title": m.title,
+                    "requires": m.requires,
+                    "status": m.status,
+                    "points": m.points,
+                    "won_on": m.won_on or None,
+                    "run_today": team_json(m.ready_team),
+                    "build": team_json(m.build_team),
+                }
+                for m in report.missions
+            ],
+            "next_builds": [step_json(s) for s in report.next_builds],
+            "long_term": [step_json(s) for s in report.long_term],
+        }
+    )
+
+
+class RoteWin(BaseModel):
+    ally_code: str
+    mission: str
+    won: bool
+
+
+# JSON body only: a page on another site can't post that without a CORS preflight,
+# so it can't tick boxes behind your back.
+@app.post("/api/rote/win")
+def api_rote_win(body: RoteWin) -> JSONResponse:
+    code = "".join(ch for ch in body.ally_code if ch.isdigit())
+    if len(code) != 9:
+        return JSONResponse({"error": "That isn't a 9-digit ally code."}, status_code=400)
+    if body.mission not in rote_mission_ids():
+        return JSONResponse({"error": "Unknown mission."}, status_code=400)
+    try:
+        wins = set_win(get_settings().data_dir, code, body.mission, body.won)
+    except (OSError, ValueError) as exc:
+        return JSONResponse({"error": f"Couldn't save: {exc}"}, status_code=500)
+    return JSONResponse({"mission": body.mission, "won_on": wins.get(body.mission)})
 
 
 @app.get("/energy", response_class=HTMLResponse)

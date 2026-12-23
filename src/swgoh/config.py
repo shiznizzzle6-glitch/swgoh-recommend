@@ -29,6 +29,7 @@ class Settings:
     cache_dir: Path
     cache_ttl_seconds: int
     rank_history_path: Path
+    data_dir: Path = Path(".data")  # hand-entered and accumulated state
 
     @property
     def has_ally_code(self) -> bool:
@@ -52,4 +53,5 @@ def get_settings() -> Settings:
         cache_dir=cache_dir,
         cache_ttl_seconds=int(os.getenv("SWGOH_CACHE_TTL", "3600")),
         rank_history_path=rank_history_path,
+        data_dir=data_dir,
     )

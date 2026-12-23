@@ -1,0 +1,176 @@
+{% extends "base.html" %}
+{% block title %}{{ report.player_name }} — Rise of the Empire Roadmap{% endblock %}
+{% block form_action %}/rote{% endblock %}
+{% block subtitle %}<span class="muted">{{ report.player_name }} · {{ ally_code }}</span>{% endblock %}
+
+{% macro points(n) %}{% if n >= 1000000 %}{{ '%.2f' % (n / 1000000) }}M{% else %}{{ (n / 1000)|round|int }}K{% endif %}{% endmacro %}
+
+{% macro team(t) %}
+  <div class="team">
+    {% for u in t.units %}
+      <span class="u{% if not u.owned %} lock{% elif not u.ready %} need{% endif %}">
+        {{ u.name }} <small>{{ u.now_label }}</small>
+        {% if u.todo %}<span class="do">{{ u.todo|join(' · ') }}</span>{% endif %}
+      </span>
+    {% endfor %}
+  </div>
+  <div class="note">
+    Est. odds {{ t.odds }}% · cleared {{ t.full }} of {{ t.attempts }} recorded
+    {% if t.winners_relic %}· winners averaged R{{ '%g' % t.winners_relic }}{% endif %}
+    {% if t.auto %}· {{ t.auto }} on auto{% endif %}
+    {% if t.missing_omicrons %}· those winners had a Territory Battle omicron on {{ t.missing_omicrons|join(', ') }}{% endif %}
+  </div>
+{% endmacro %}
+
+{% macro build(s, number) %}
+  <article class="squad">
+    <div class="top">
+      <span class="rank">{{ number }}</span>
+      <span class="nm">{{ s.plan.title }}</span>
+      <span class="muted">{{ s.plan.requires }}</span>
+      <span class="spacer"></span>
+      <span class="badge">effort {{ '%g' % s.effort }}</span>
+      {% if s.adds_mission %}<span class="badge speed">{{ s.ready_after }} of {{ report.summary.total }} covered</span>{% endif %}
+    </div>
+    <ul class="issues">
+      {% for u in s.team.todo %}
+        <li><strong>{{ u.name }}</strong>: {{ u.todo|join(', then ') }}
+          {% if u.required and not u.owned %}<span class="tag"><strong>required</strong></span>{% endif %}
+          {% if u.later_phases %}<span class="tag">still wins in P{{ u.later_phases|join(', P') }}</span>{% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+    <div class="note">
+      {% if s.plan.points %}Mission worth {{ points(s.plan.points) }}.{% else %}Special mission: pays rewards, not points.{% endif %}
+      Est. odds {{ s.team.odds }}% ({{ s.team.full }} of {{ s.team.attempts }} recorded clears).
+      {% if s.team.todo|length < s.team.units|length %}
+        The rest of the team is ready:
+        {% for u in s.team.units if u.ready %}{{ u.name }}{% if not loop.last %}, {% endif %}{% endfor %}.
+      {% endif %}
+      {% if not s.adds_mission %}Doesn't cover another mission by itself; it pays off with the steps after it.{% endif %}
+    </div>
+  </article>
+{% endmacro %}
+
+{% block content %}
+  {% set now = report.summary %}
+  <h2 style="margin:.2rem 0 .3rem">Rise of the Empire roadmap</h2>
+  <p class="note" style="margin:0 0 1.2rem">
+    Win every mission in a phase, then move to the next. Each mission needs its own team and no unit
+    can be used twice in a phase, so this plans all of a phase's teams together.
+    {% if report.phase == report.focus_phase %}You're working on <strong>phase {{ report.focus_phase }}</strong>.
+    {% else %}You're looking ahead; your current goal is <a href="/rote?ally_code={{ ally_code }}">phase {{ report.focus_phase }}</a>.{% endif %}
+  </p>
+  <div id="save-error" role="alert" hidden></div>
+
+  <div class="phases">
+    {% for p in report.phases %}
+      <a class="phase{% if p.phase == report.phase %} on{% endif %}" href="/rote?ally_code={{ ally_code }}&amp;phase={{ p.phase }}"
+         {% if p.phase == report.phase %}aria-current="page"{% endif %}>
+        <div class="k">Phase {{ p.phase }}{% if p.phase == report.focus_phase %} · current goal{% endif %}</div>
+        <div class="v">{{ p.won }} of {{ p.total }} won</div>
+        <div class="bar"><i class="won" style="width:{{ (100 * p.won / p.total)|round|int }}%"></i></div>
+        <div class="k">{{ p.ready }} ready to run</div>
+      </a>
+    {% endfor %}
+  </div>
+
+  <div class="cards">
+    <div class="card"><div class="k">Missions won</div><div class="v">{{ now.won }}/{{ now.total }}</div></div>
+    <div class="card"><div class="k">Teams ready now</div><div class="v">{{ now.ready }}/{{ now.total }}</div></div>
+    <div class="card"><div class="k">Points in reach</div><div class="v">{{ points(now.points_ready) }}</div>
+      <div class="muted">of {{ points(now.points_total) }}</div></div>
+    <div class="card"><div class="k">Effort left</div><div class="v">{{ now.effort }}</div>
+      {% if history|length > 1 and history[0].effort.get(report.phase) is not none %}
+        {% set diff = history[0].effort[report.phase] - now.effort %}
+        <div class="muted">{% if diff > 0 %}down {{ diff }}{% elif diff < 0 %}up {{ -diff }}{% else %}no change{% endif %} since {{ history[0].day }}</div>
+      {% endif %}
+    </div>
+  </div>
+
+  {% if report.next_builds %}
+    <h3>Build next, in this order</h3>
+    <p class="note" style="margin:0 0 .8rem">Units you already own. Best return for the work comes first.</p>
+    {% for s in report.next_builds %}{{ build(s, loop.index) }}{% endfor %}
+  {% endif %}
+
+  {% if report.long_term %}
+    <h3>Needs an unlock</h3>
+    <p class="note" style="margin:0 0 .8rem">
+      These teams include a unit you don't own. Units tagged "required" are named by the mission, so there's no way around
+      them. The others are the least-work teams found; see each mission below for alternatives.
+    </p>
+    {% for s in report.long_term %}{{ build(s, report.next_builds|length + loop.index) }}{% endfor %}
+  {% endif %}
+
+  <h3>Every phase {{ report.phase }} mission</h3>
+  <p class="note" style="margin:0 0 .8rem">Tick a mission when you've beaten it. The game doesn't report this, so it's yours to track.</p>
+  {% for planet, rows in report.missions|groupby('planet') %}
+    <h4 class="lane {{ {'Dark Side':'dark','Mixed':'mix','Light Side':'light'}[rows[0].lane] }}">{{ planet }} · {{ rows[0].lane }}</h4>
+    {% for m in rows %}
+      <article class="mission" id="{{ m.id }}">
+        <div class="top">
+          <span class="nm">{{ m.label }}</span>
+          <span class="st {{ m.status }}">{{ {'won':'Won','ready':'Ready','build':'Build','unlock':'Needs unlock','unknown':'No known team'}[m.status] }}</span>
+          <span class="muted">{{ m.requires }}</span>
+          <span class="spacer"></span>
+          <label><input type="checkbox" data-mission="{{ m.id }}" {% if m.won_on %}checked{% endif %}>
+            Won{% if m.won_on %} {{ m.won_on }}{% endif %}</label>
+        </div>
+        <div class="note">
+          {{ m.where }}{% if m.min_relic %} · Relic {{ m.min_relic }}+{% endif %} and 7★
+          · {% if m.points %}{{ points(m.points) }}{% else %}rewards only{% endif %}
+          {% if m.clear_rate is not none %}· {{ m.clear_rate }}% of {{ '{:,}'.format(m.battles) }} recorded battles cleared it{% endif %}
+          {% if m.kind == 'fleet' %}· needs a capital ship and 3 others; the rest are reinforcements{% endif %}
+        </div>
+        {% if m.ready_team %}<div class="row"><strong>Run today</strong>{{ team(m.ready_team) }}</div>{% endif %}
+        {% if m.build_team and (not m.ready_team or m.build_team.ids != m.ready_team.ids) %}
+          <div class="row"><strong>{% if m.ready_team %}In the full phase plan{% else %}Build toward{% endif %}</strong>{{ team(m.build_team) }}</div>
+        {% elif not m.build_team %}
+          <div class="row muted">{% if m.options %}Every known team shares units with another mission's team.{% else %}Nobody has recorded a clear here yet.{% endif %}</div>
+        {% endif %}
+        {% set others = m.options|rejectattr('ids', 'equalto', m.build_team.ids if m.build_team else none)|rejectattr('ids', 'equalto', m.ready_team.ids if m.ready_team else none)|list %}
+        {% if others %}
+          <details><summary>Other teams that clear this ({{ others|length }})</summary>
+            {% for t in others %}<div class="row">{{ team(t) }}</div>{% endfor %}
+          </details>
+        {% endif %}
+      </article>
+    {% endfor %}
+  {% endfor %}
+
+  <p class="note">
+    <strong>How to read this.</strong> "Ready" means every unit meets the game's 7★ and relic floors, not that a win is certain.
+    Effort is a rough score for comparing teams (later gear and relic levels cost more), not a count of materials.
+    Odds are estimated from recorded clears and lowered when your relics are below what winners used; mods aren't included.
+    Teams and clear rates come from <a href="{{ source.source }}" rel="noopener">Holotables</a>, collected {{ source.fetched }}.
+    Points and entry rules come from the game.
+  </p>
+
+  <script>
+    (function () {
+      var error = document.getElementById('save-error');
+      document.querySelectorAll('input[data-mission]').forEach(function (box) {
+        box.addEventListener('change', function () {
+          box.disabled = true;
+          error.hidden = true;
+          fetch('/api/rote/win', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ ally_code: '{{ report.ally_code }}', mission: box.dataset.mission, won: box.checked })
+          }).then(function (r) {
+            return r.json().then(function (d) { if (!r.ok) throw new Error(d.error || 'Not saved.'); });
+          }).then(function () {
+            location.reload();
+          }).catch(function (e) {
+            box.checked = !box.checked;
+            box.disabled = false;
+            error.textContent = "That tick wasn't saved. " + e.message;
+            error.hidden = false;
+            error.scrollIntoView({ block: 'center' });
+          });
+        });
+      });
+    })();
+  </script>
+{% endblock %}
